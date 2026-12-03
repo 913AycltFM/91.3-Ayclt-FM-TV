@@ -202,6 +202,12 @@ def parse_tunarr_m3u(content):
     ids = [item["id"] for item in entries]
     if len(ids) != len(set(ids)):
         raise RuntimeError("Tunarr M3U contains duplicate channel IDs.")
+    collisions = sorted(set(ids) & RADIO_CHANNEL_IDS)
+    if collisions:
+        raise RuntimeError(f"Tunarr channel IDs conflict with fixed radio IDs: {collisions}")
+    for channel in entries:
+        if not channel["display"]:
+            channel["display"] = channel["name"]
     return entries
 
 
