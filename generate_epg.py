@@ -196,9 +196,11 @@ def parse_tunarr_m3u(content):
         icon = attributes.get("tvg-logo", "")
         if not any(not line.strip().startswith("#") for line in block[1:]):
             raise RuntimeError(f"Tunarr channel {channel_id} has no stream URL.")
-        # Reserve the 2.x range for Tunarr: 2.1 through 2.9, then 3.1, 3.2, etc.
+        # Preserve an explicit Tunarr channel number of 2. Other Tunarr
+        # channels remain automatically numbered 2.1 through 2.9, then 3.1,
+        # 3.2, etc., in feed order.
         channel_number = len(entries) + 1
-        display_number = f"{2 + (channel_number - 1) // 9}.{(channel_number - 1) % 9 + 1}"
+        display_number = "2" if attributes.get("tvg-chno", "").strip() == "2" else f"{2 + (channel_number - 1) // 9}.{(channel_number - 1) % 9 + 1}"
         if re.search(r'tvg-chno="[^"]*"', block[0]):
             block[0] = re.sub(r'tvg-chno="[^"]*"', f'tvg-chno="{display_number}"', block[0], count=1)
         else:
