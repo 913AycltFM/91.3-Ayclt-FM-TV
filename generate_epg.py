@@ -36,7 +36,7 @@ CHANNELS = [
     {"id": "GamingCentralRadio", "display": "1.5", "name": "Gaming Central Radio", "description": "Your game, our community. Gaming Central, for gamers and music together!", "icon": "https://radio.913aycltfm.com/static/uploads/gaming_central_radio/album_art.1794878937.png", "background": "https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png"},
     {"id": "913AycltFMLiveStudioCam", "display": "1.6", "name": "91.3 Ayclt FM Live Studio Cam", "description": "La Marque TX #1 Hit Music Station", "icon": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/album_art.1794485401.png", "background": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg"},
     {"id": "913AycltFMMobileStudioCam", "display": "1.7", "name": "91.3 Ayclt FM Mobile Studio Cam", "description": "La Marque TX #1 Hit Music Station", "icon": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/album_art.1794485401.png", "background": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg"},
-    {"id": "C1.49.tunarr.com", "display": "1.8", "name": "djay CM TV", "description": "djay CM TV", "icon": "http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg", "background": "http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg"},
+    {"id": "C1.49.tunarr.com", "display": "2", "name": "djay CM TV", "description": "djay CM TV", "icon": "http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg", "background": "http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg"},
 ]
 
 def fetch_json(url):
