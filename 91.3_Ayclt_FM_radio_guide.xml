@@ -37,16 +37,16 @@
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/album_art.1794485401.png" />
   </channel>
   <channel id="C1.49.tunarr.com">
-    <display-name>2.1</display-name>
+    <display-name>2</display-name>
     <display-name>djay CM TV</display-name>
     <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
   </channel>
   <channel id="C2.50.tunarr.com">
-    <display-name>2</display-name>
+    <display-name>2.1</display-name>
     <display-name>91.3 Ayclt FM TV</display-name>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </channel>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="913AycltFM">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFM">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
@@ -831,12 +831,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210082000 -0600" channel="913AycltFM">
+  <programme start="20261210070000 -0600" stop="20261210082500 -0600" channel="913AycltFM">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="913AycltFMHD2">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMHD2">
     <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
@@ -1676,12 +1676,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082000 -0600" channel="913AycltFMHD2">
+  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="913AycltFMHD2">
     <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="913AycltFMHD3">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMHD3">
     <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
@@ -2521,12 +2521,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082000 -0600" channel="913AycltFMHD3">
+  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="913AycltFMHD3">
     <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="913AycltFMHD4">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMHD4">
     <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
@@ -3366,12 +3366,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082000 -0600" channel="913AycltFMHD4">
+  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="913AycltFMHD4">
     <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="913AycltFMLiveStudioCam">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMLiveStudioCam">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
@@ -4156,12 +4156,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210082000 -0600" channel="913AycltFMLiveStudioCam">
+  <programme start="20261210070000 -0600" stop="20261210082500 -0600" channel="913AycltFMLiveStudioCam">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="913AycltFMMobileStudioCam">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMMobileStudioCam">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
@@ -4946,12 +4946,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210082000 -0600" channel="913AycltFMMobileStudioCam">
+  <programme start="20261210070000 -0600" stop="20261210082500 -0600" channel="913AycltFMMobileStudioCam">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203091702 -0600" channel="C1.49.tunarr.com">
+  <programme start="20261203082500 -0600" stop="20261203091702 -0600" channel="C1.49.tunarr.com">
     <title lang="en">Eternals</title>
     <desc lang="en">The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.</desc>
     <icon src="http://tv.913aycltfm.com/api/programs/2e5c01d1-7229-498c-bd8b-2fee8a68709c/artwork/poster" />
@@ -5761,17 +5761,12 @@
     <desc lang="en">djay CM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082000 -0600" channel="C1.49.tunarr.com">
+  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="C1.49.tunarr.com">
     <title lang="en">djay CM TV</title>
     <desc lang="en">djay CM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203082253 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Beautiful Crazy by The Cheeney Brothers (September 12, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9da172fa-b0d6-4969-b201-f174e49e03cf/artwork/poster" />
-  </programme>
-  <programme start="20261203082253 -0600" stop="20261203082824 -0600" channel="C2.50.tunarr.com">
+  <programme start="20261203082500 -0600" stop="20261203082824 -0600" channel="C2.50.tunarr.com">
     <title lang="en">Yellow by The Cheeney Brothers (October 4, 2025)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/api/programs/d0ab6d57-8f8a-469d-824e-68d661049688/artwork/poster" />
@@ -7316,12 +7311,12 @@
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082000 -0600" channel="C2.50.tunarr.com">
+  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="C2.50.tunarr.com">
     <title lang="en">91.3 Ayclt FM TV</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203082000 -0600" stop="20261203090000 -0600" channel="GamingCentralRadio">
+  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="GamingCentralRadio">
     <title lang="en">Gaming Central Radio</title>
     <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
@@ -8161,7 +8156,7 @@
     <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082000 -0600" channel="GamingCentralRadio">
+  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="GamingCentralRadio">
     <title lang="en">Gaming Central Radio</title>
     <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
