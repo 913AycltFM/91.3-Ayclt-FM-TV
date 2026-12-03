@@ -256,7 +256,13 @@ def update_combined_playlist(tunarr_channels):
         output.extend(item)
     for channel in tunarr_channels:
         output.extend(channel["m3u_block"])
-    path.write_text("\n".join(output).rstrip() + "\n", encoding="utf-8")
+    # Add a blank line between channel blocks for easier playlist readability.
+    spaced_output = []
+    for line in output:
+        if line.startswith("#EXTINF:") and spaced_output and spaced_output[-1] != "":
+            spaced_output.append("")
+        spaced_output.append(line)
+    path.write_text("\n".join(spaced_output).rstrip() + "\n", encoding="utf-8")
     print(f"Updated combined M3U with {len(tunarr_channels)} Tunarr channels.")
 
 
