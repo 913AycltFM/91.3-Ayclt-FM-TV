@@ -46,36 +46,7 @@
     <display-name>91.3 Ayclt FM TV</display-name>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </channel>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFM">
-    <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
-    <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
-  </programme>
-  <programme start="20261203090000 -0600" stop="20261203130000 -0600" channel="913AycltFM">
-    <title lang="en">Rock Doc</title>
-    <desc lang="en">Live DJ: Rock Doc</desc>
-    <icon src="https://radio.913aycltfm.com/api/station/91.3_ayclt_fm/streamer/3/art" />
-    <live/>
-    <category lang="en">Radio Show</category>
-    <sub-title lang="en">LIVE</sub-title>
-    <new/>
-  </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="913AycltFM">
-    <title lang="en">91.3 Ayclt FM</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
-  </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="913AycltFM">
-    <title lang="en">91.3 Ayclt FM</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
-  </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="913AycltFM">
-    <title lang="en">91.3 Ayclt FM</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
-  </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="913AycltFM">
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="913AycltFM">
     <title lang="en">91.3 Ayclt FM</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
@@ -831,52 +802,41 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210082500 -0600" channel="913AycltFM">
+  <programme start="20261210070000 -0600" stop="20261210090000 -0600" channel="913AycltFM">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
+  <programme start="20261210090000 -0600" stop="20261210130000 -0600" channel="913AycltFM">
+    <title lang="en">Rock Doc</title>
+    <desc lang="en">Live DJ: Rock Doc</desc>
+    <icon src="https://radio.913aycltfm.com/api/station/91.3_ayclt_fm/streamer/3/art" />
+    <live/>
+    <category lang="en">Radio Show</category>
+    <sub-title lang="en">LIVE</sub-title>
+    <new/>
   </programme>
-  <programme start="20261203090000 -0600" stop="20261203100000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="913AycltFM">
+    <title lang="en">91.3 Ayclt FM</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203100000 -0600" stop="20261203110000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="913AycltFM">
+    <title lang="en">91.3 Ayclt FM</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203110000 -0600" stop="20261203120000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="913AycltFM">
+    <title lang="en">91.3 Ayclt FM</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203130000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="913AycltFM">
+    <title lang="en">91.3 Ayclt FM</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
-  </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
-  </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="913AycltFMHD2">
-    <title lang="en">91.3 Ayclt FM HD2</title>
-    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
-  </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="913AycltFMHD2">
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="913AycltFMHD2">
     <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
@@ -1676,52 +1636,52 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="913AycltFMHD2">
+  <programme start="20261210080000 -0600" stop="20261210090000 -0600" channel="913AycltFMHD2">
     <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210090000 -0600" stop="20261210100000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203090000 -0600" stop="20261203100000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203100000 -0600" stop="20261203110000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210110000 -0600" stop="20261210120000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203110000 -0600" stop="20261203120000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210120000 -0600" stop="20261210130000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203130000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="913AycltFMHD3">
-    <title lang="en">91.3 Ayclt FM HD3</title>
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="913AycltFMHD2">
+    <title lang="en">91.3 Ayclt FM HD2</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd2/background.1794491282.jpg" />
   </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="913AycltFMHD3">
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="913AycltFMHD3">
     <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
@@ -2521,52 +2481,52 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="913AycltFMHD3">
+  <programme start="20261210080000 -0600" stop="20261210090000 -0600" channel="913AycltFMHD3">
     <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210090000 -0600" stop="20261210100000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203090000 -0600" stop="20261203100000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203100000 -0600" stop="20261203110000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210110000 -0600" stop="20261210120000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203110000 -0600" stop="20261203120000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210120000 -0600" stop="20261210130000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203130000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="913AycltFMHD4">
-    <title lang="en">91.3 Ayclt FM HD4</title>
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="913AycltFMHD3">
+    <title lang="en">91.3 Ayclt FM HD3</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd3/background.1794491309.jpg" />
   </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="913AycltFMHD4">
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="913AycltFMHD4">
     <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
@@ -3366,41 +3326,52 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="913AycltFMHD4">
+  <programme start="20261210080000 -0600" stop="20261210090000 -0600" channel="913AycltFMHD4">
     <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMLiveStudioCam">
-    <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
-    <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
-  </programme>
-  <programme start="20261203090000 -0600" stop="20261203130000 -0600" channel="913AycltFMLiveStudioCam">
-    <title lang="en">Rock Doc</title>
-    <desc lang="en">Live DJ: Rock Doc</desc>
-    <icon src="https://radio.913aycltfm.com/api/station/91.3_ayclt_fm/streamer/3/art" />
-    <live/>
-    <category lang="en">Radio Show</category>
-    <sub-title lang="en">LIVE</sub-title>
-    <new/>
-  </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="913AycltFMLiveStudioCam">
-    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
+  <programme start="20261210090000 -0600" stop="20261210100000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="913AycltFMLiveStudioCam">
-    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
+  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="913AycltFMLiveStudioCam">
-    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
+  <programme start="20261210110000 -0600" stop="20261210120000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
   </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="913AycltFMLiveStudioCam">
+  <programme start="20261210120000 -0600" stop="20261210130000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+  </programme>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+  </programme>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+  </programme>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+  </programme>
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="913AycltFMHD4">
+    <title lang="en">91.3 Ayclt FM HD4</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm_hd4/background.1794880715.jpg" />
+  </programme>
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="913AycltFMLiveStudioCam">
     <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
@@ -4156,17 +4127,12 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210082500 -0600" channel="913AycltFMLiveStudioCam">
+  <programme start="20261210070000 -0600" stop="20261210090000 -0600" channel="913AycltFMLiveStudioCam">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="913AycltFMMobileStudioCam">
-    <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
-    <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
-  </programme>
-  <programme start="20261203090000 -0600" stop="20261203130000 -0600" channel="913AycltFMMobileStudioCam">
+  <programme start="20261210090000 -0600" stop="20261210130000 -0600" channel="913AycltFMLiveStudioCam">
     <title lang="en">Rock Doc</title>
     <desc lang="en">Live DJ: Rock Doc</desc>
     <icon src="https://radio.913aycltfm.com/api/station/91.3_ayclt_fm/streamer/3/art" />
@@ -4175,22 +4141,27 @@
     <sub-title lang="en">LIVE</sub-title>
     <new/>
   </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="913AycltFMMobileStudioCam">
-    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="913AycltFMLiveStudioCam">
+    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="913AycltFMMobileStudioCam">
-    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="913AycltFMLiveStudioCam">
+    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="913AycltFMMobileStudioCam">
-    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="913AycltFMLiveStudioCam">
+    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="913AycltFMMobileStudioCam">
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="913AycltFMLiveStudioCam">
+    <title lang="en">91.3 Ayclt FM Live Studio Cam</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
+  </programme>
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="913AycltFMMobileStudioCam">
     <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
@@ -4946,32 +4917,41 @@
     <desc lang="en">La Marque TX #1 Hit Music Station</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210082500 -0600" channel="913AycltFMMobileStudioCam">
+  <programme start="20261210070000 -0600" stop="20261210090000 -0600" channel="913AycltFMMobileStudioCam">
     <title lang="en">Best Of JB In the Morning (Thursday Edition)</title>
     <desc lang="en">Playlist: Best Of JB In the Morning (Thursday Edition)</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203091702 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">Eternals</title>
-    <desc lang="en">The Eternals are a team of ancient aliens who have been living on Earth in secret for thousands of years. When an unexpected tragedy forces them out of the shadows, they are forced to reunite against mankind’s most ancient enemy, the Deviants.</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/2e5c01d1-7229-498c-bd8b-2fee8a68709c/artwork/poster" />
+  <programme start="20261210090000 -0600" stop="20261210130000 -0600" channel="913AycltFMMobileStudioCam">
+    <title lang="en">Rock Doc</title>
+    <desc lang="en">Live DJ: Rock Doc</desc>
+    <icon src="https://radio.913aycltfm.com/api/station/91.3_ayclt_fm/streamer/3/art" />
+    <live/>
+    <category lang="en">Radio Show</category>
+    <sub-title lang="en">LIVE</sub-title>
+    <new/>
   </programme>
-  <programme start="20261203091702 -0600" stop="20261203104749 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">Rush Hour 3</title>
-    <desc lang="en">After a botched assassination attempt, the mismatched duo finds themselves in Paris, struggling to retrieve a precious list of names, as the murderous crime syndicate's henchmen try their best to stop them. Once more, Lee and Carter must fight their way through dangerous gangsters; however, this time, the past has come back to haunt Lee. Will the boys get the job done once and for all?</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/dd90997c-1b95-4796-8a67-8dd5478f203b/artwork/poster" />
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="913AycltFMMobileStudioCam">
+    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203104749 -0600" stop="20261203132210 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">Transformers: Dark of the Moon</title>
-    <desc lang="en">The Autobots continue to work for NEST, now no longer in secret. But after discovering a strange artifact during a mission in Chernobyl, it becomes apparent to Optimus Prime that the United States government has been less than forthright with them.</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9f647699-b4b1-4514-8ecc-dd3eacfa9b7c/artwork/poster" />
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="913AycltFMMobileStudioCam">
+    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203132210 -0600" stop="20261203151125 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">The Ice Road</title>
-    <desc lang="en">After a remote diamond mine collapses in far northern Canada, an ice road driver must lead an impossible rescue mission over a frozen ocean to save the trapped miners.</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9002d71c-7544-4e0d-a208-47c7ee93d03d/artwork/poster" />
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="913AycltFMMobileStudioCam">
+    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
   </programme>
-  <programme start="20261203151125 -0600" stop="20261203164110 -0600" channel="C1.49.tunarr.com">
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="913AycltFMMobileStudioCam">
+    <title lang="en">91.3 Ayclt FM Mobile Studio Cam</title>
+    <desc lang="en">La Marque TX #1 Hit Music Station</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg" />
+  </programme>
+  <programme start="20261203162500 -0600" stop="20261203164110 -0600" channel="C1.49.tunarr.com">
     <title lang="en">Robots</title>
     <desc lang="en">Rodney Copperbottom is a young robot inventor who dreams of making the world a better place, until the evil Ratchet takes over Bigweld Industries. Now, Rodney's dreams – and those of his friends – are in danger of becoming obsolete.</desc>
     <icon src="http://tv.913aycltfm.com/api/programs/5e4eae24-5d21-4086-980f-08ed59d1e961/artwork/poster" />
@@ -4986,42 +4966,32 @@
     <desc lang="en">A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.</desc>
     <icon src="http://tv.913aycltfm.com/api/programs/4b21a347-b270-4ddb-8e8e-79d943453adf/artwork/poster" />
   </programme>
-  <programme start="20261203211928 -0600" stop="20261203220000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  <programme start="20261203211928 -0600" stop="20261203231208 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">Baby Driver</title>
+    <desc lang="en">After being coerced into working for a crime boss, a young getaway driver finds himself taking part in a heist doomed to fail.</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/b97f7115-8336-48f8-b13d-6a829e124a10/artwork/poster" />
   </programme>
-  <programme start="20261203220000 -0600" stop="20261203230000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  <programme start="20261203231208 -0600" stop="20261203233443 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">Rick and Morty</title>
+    <desc lang="en">Rick, Morty, Beth, Summer and Jerry share a galactic adventure.</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/65c2b03e-1e92-4237-a780-51f4049b9ee1/artwork/poster" />
   </programme>
-  <programme start="20261203230000 -0600" stop="20261204000000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  <programme start="20261203233443 -0600" stop="20261204015215 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">Wicked: For Good</title>
+    <desc lang="en">As an angry mob rises against the Wicked Witch, Glinda and Elphaba must unite one last time with honesty and empathy to fulfill their shared destiny and change the fate of Oz forever.</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/07beb43e-760d-4230-ae8d-fd83d95b51fd/artwork/poster" />
   </programme>
-  <programme start="20261204000000 -0600" stop="20261204010000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  <programme start="20261204015215 -0600" stop="20261204032455 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">Minions &amp; Monsters</title>
+    <desc lang="en">This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/21f4d485-06ef-4f8c-b153-da8131d670a6/artwork/poster" />
   </programme>
-  <programme start="20261204010000 -0600" stop="20261204020000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  <programme start="20261204032455 -0600" stop="20261204045948 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">Rumble</title>
+    <desc lang="en">In a world where monster wrestling is a global sport and monsters are superstar athletes, teenage Winnie seeks to follow in her father’s footsteps by coaching a loveable underdog monster into a champion.</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/6d0c9fa2-0365-41b3-aab4-9d85882d10b5/artwork/poster" />
   </programme>
-  <programme start="20261204020000 -0600" stop="20261204030000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
-  </programme>
-  <programme start="20261204030000 -0600" stop="20261204040000 -0600" channel="C1.49.tunarr.com">
-    <title lang="en">djay CM TV</title>
-    <desc lang="en">djay CM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
-  </programme>
-  <programme start="20261204040000 -0600" stop="20261204050000 -0600" channel="C1.49.tunarr.com">
+  <programme start="20261204045948 -0600" stop="20261204050000 -0600" channel="C1.49.tunarr.com">
     <title lang="en">djay CM TV</title>
     <desc lang="en">djay CM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
@@ -5761,517 +5731,52 @@
     <desc lang="en">djay CM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="C1.49.tunarr.com">
+  <programme start="20261210080000 -0600" stop="20261210090000 -0600" channel="C1.49.tunarr.com">
     <title lang="en">djay CM TV</title>
     <desc lang="en">djay CM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203082824 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (October 4, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d0ab6d57-8f8a-469d-824e-68d661049688/artwork/poster" />
-  </programme>
-  <programme start="20261203082824 -0600" stop="20261203083413 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Wonderwall by The Cheeney Brothers (August 1, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/fedd6372-3d67-4278-8964-8e17e63c1ea6/artwork/poster" />
-  </programme>
-  <programme start="20261203083413 -0600" stop="20261203084218 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Viva La Vida and Bad Habits by The Cheeney Brothers (September 5, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/0c6d9659-bce5-47a8-adac-5136379879de/artwork/poster" />
-  </programme>
-  <programme start="20261203084218 -0600" stop="20261203084701 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Southern Goodbyes by The Cheeney Brothers (February 8, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/e40f74d1-15b6-4f75-8a2a-66984c04696a/artwork/poster" />
-  </programme>
-  <programme start="20261203084701 -0600" stop="20261203085717 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Seminole Wind and Wagon Wheel by The Cheeney Brothers (March 21, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5b62c5ea-d086-47b7-821b-5b610a013c06/artwork/poster" />
-  </programme>
-  <programme start="20261203085717 -0600" stop="20261203090138 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Every Rose Has Its Thorn by The Cheeney Brothers (May 10, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/a3a2ae73-24c2-46d5-a56a-e805ff173bf5/artwork/poster" />
-  </programme>
-  <programme start="20261203090138 -0600" stop="20261203090605 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Faithfully by The Cheeney Brothers (July 18, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/f8fc043e-64b6-466b-9900-4150314951c7/artwork/poster" />
-  </programme>
-  <programme start="20261203090605 -0600" stop="20261203091031 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Drift Away by The Cheeney Brothers (November 17, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/cbcea7e2-b001-4a2f-9e28-37354d80c8dc/artwork/poster" />
-  </programme>
-  <programme start="20261203091031 -0600" stop="20261203091523 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">When You Say Nothing At All by The Cheeney Brothers (July 25, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/2477f394-360c-4ef7-afdd-9506fccc4aae/artwork/poster" />
-  </programme>
-  <programme start="20261203091523 -0600" stop="20261203091901 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">There Is a House in New Orleans by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d6a42934-6c2d-405e-a6e0-6e41187e56b0/artwork/poster" />
-  </programme>
-  <programme start="20261203091901 -0600" stop="20261203092256 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (October 18, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/66cd7695-43e6-4de1-8dbf-a882b38bfeec/artwork/poster" />
-  </programme>
-  <programme start="20261203092256 -0600" stop="20261203092741 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (June 27, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/b0ad475b-d336-48b2-9854-bc84d268a32a/artwork/poster" />
-  </programme>
-  <programme start="20261203092741 -0600" stop="20261203093144 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (July 10, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/69ed783b-eeb8-4ae6-8802-26dc58752492/artwork/poster" />
-  </programme>
-  <programme start="20261203093144 -0600" stop="20261203093532 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Fairytale by The Cheeney Brothers (October 25, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/7a004d0c-db66-494a-b5a6-935e3bb2c4fe/artwork/poster" />
-  </programme>
-  <programme start="20261203093532 -0600" stop="20261203094032 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">With You by Chase Cheeney (July 25, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9f3fff3b-a6a0-46ab-94b3-265853a608c7/artwork/poster" />
-  </programme>
-  <programme start="20261203094032 -0600" stop="20261203094537 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Free Fallin’  by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/54e81935-8b4f-4b19-926a-d9345ee59f1a/artwork/poster" />
-  </programme>
-  <programme start="20261203094537 -0600" stop="20261203095100 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Magic by The Cheeney Brothers (July 18, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5d5f9cb2-a61a-4ca1-b14d-d28f6d15e7f2/artwork/poster" />
-  </programme>
-  <programme start="20261203095100 -0600" stop="20261203095409 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Astray by The Cheeney Brothers (October 25, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/7f93b3ad-1a06-4e15-b010-b06278b1319a/artwork/poster" />
-  </programme>
-  <programme start="20261203095409 -0600" stop="20261203095820 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Suspicious Minds by The Cheeney Brothers (October 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5ae4fda9-267f-4c67-97a0-efab572b07b4/artwork/poster" />
-  </programme>
-  <programme start="20261203095820 -0600" stop="20261203100138 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Amarillo by Morning by The Cheeney Brothers (November 29, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/c11d3879-77f5-4aa4-95a6-7a704e1c9aeb/artwork/poster" />
-  </programme>
-  <programme start="20261203100138 -0600" stop="20261203100543 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Mustang Sally by The Cheeney Brothers (February 8, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/bf9585e1-c914-4f00-b84a-2574c8d7e18e/artwork/poster" />
-  </programme>
-  <programme start="20261203100543 -0600" stop="20261203101029 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (October 18, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/3889b637-9aa3-47bd-ae7c-66a1a3691848/artwork/poster" />
-  </programme>
-  <programme start="20261203101029 -0600" stop="20261203101616 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Unknown Song by The Cheeney Brothers (September 12, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/7136adb0-df7e-4a6f-ac70-0a99a2f2f737/artwork/poster" />
-  </programme>
-  <programme start="20261203101616 -0600" stop="20261203102050 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Folsom Prison Blues by The Cheeney Brothers (November 29, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/b193a416-ffe8-4433-bbc4-29940f56de43/artwork/poster" />
-  </programme>
-  <programme start="20261203102050 -0600" stop="20261203102626 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Friends in Low Places by The Cheeney Brothers (March 21, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/667b270e-8f0c-4578-b367-b4f6209dbb6f/artwork/poster" />
-  </programme>
-  <programme start="20261203102626 -0600" stop="20261203102946 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Beautiful Crazy by The Cheeney Brothers (August 16, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d072a399-9262-498d-922c-069f1e617fab/artwork/poster" />
-  </programme>
-  <programme start="20261203102946 -0600" stop="20261203103848 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Fool Around and Fell in Love and Every Rose Has It's Thorn by The Cheeney Brothers (March 21, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/a2fe87d0-e0f4-4000-beb2-4b403271d962/artwork/poster" />
-  </programme>
-  <programme start="20261203103848 -0600" stop="20261203104235 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Drinkin’ Problem by The Cheeney Brothers (January 31, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/e04b9d46-a4fa-4de8-86fa-e68ec7d966be/artwork/poster" />
-  </programme>
-  <programme start="20261203104235 -0600" stop="20261203104731 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (July 10, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/59f5d221-1257-4d2e-92d0-6c23e488d480/artwork/poster" />
-  </programme>
-  <programme start="20261203104731 -0600" stop="20261203105110 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Runaway Train by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/62eda580-b1fa-422f-9e8f-81dde8d57a87/artwork/poster" />
-  </programme>
-  <programme start="20261203105110 -0600" stop="20261203105623 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Every Rose Has It's Thorn by The Cheeney Brothers (January 2, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/4e50e2b5-f104-447f-b083-caea8f0d7431/artwork/poster" />
-  </programme>
-  <programme start="20261203105623 -0600" stop="20261203110201 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Snow by Chase H. Cheeney (October 25, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/6a279fcc-36b6-48c7-b5a9-bb767c3d7816/artwork/poster" />
-  </programme>
-  <programme start="20261203110201 -0600" stop="20261203110619 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Drift Away by The Cheeney Brothers (May 4, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/0ee2a8cc-23a3-42dd-9961-cb83bd8dd419/artwork/poster" />
-  </programme>
-  <programme start="20261203110619 -0600" stop="20261203111052 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">She Will Be Loved by The Cheeney Brothers (August 16, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9e9be567-39fd-40bc-b488-1f32f8f9b2ee/artwork/poster" />
-  </programme>
-  <programme start="20261203111052 -0600" stop="20261203111441 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Keep Your Hands To Yourself by The Cheeney Brothers (August 1, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/eca387c4-3542-460c-84f1-6d3739091202/artwork/poster" />
-  </programme>
-  <programme start="20261203111441 -0600" stop="20261203111813 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">A Bar Song (Tipsy) by The Cheeney Brothers (May 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/58d3692e-0a30-4387-be91-c7a7e5849139/artwork/poster" />
-  </programme>
-  <programme start="20261203111813 -0600" stop="20261203112117 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Head Over Boots by The Cheeney Brothers (October 18, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/8d2a6121-1439-4c7b-8d12-19886b59aa86/artwork/poster" />
-  </programme>
-  <programme start="20261203112117 -0600" stop="20261203112538 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Wonderwall by The Cheeney Brothers (September 5, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/4e2b6b8c-d1d2-4d83-b0e9-ac347191da65/artwork/poster" />
-  </programme>
-  <programme start="20261203112538 -0600" stop="20261203112909 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Bad Moon Rising by The Cheeney Brothers (June 27, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/bfce4d1c-ca91-4d90-9e32-b8914f989fca/artwork/poster" />
-  </programme>
-  <programme start="20261203112909 -0600" stop="20261203113446 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Free Bird by The Cheeney Brothers (June 29, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/97e69018-cadd-404f-ad0f-cea7aa1b2d13/artwork/poster" />
-  </programme>
-  <programme start="20261203113446 -0600" stop="20261203114115 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Sign of the Times by The Cheeney Brothers (January 2, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/3c2a3c84-1cba-40f2-b6ed-6061ec0e7597/artwork/poster" />
-  </programme>
-  <programme start="20261203114115 -0600" stop="20261203114755 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Snow by Chase H. Cheeney (January 2, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/ecf7d057-fede-4d15-a506-5579603ade6f/artwork/poster" />
-  </programme>
-  <programme start="20261203114755 -0600" stop="20261203115200 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Drift Away by The Cheeney Brothers (August 1, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/72562156-dbf9-4d39-be17-d37945dd9495/artwork/poster" />
-  </programme>
-  <programme start="20261203115200 -0600" stop="20261203115650 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">When You Say Nothing At All by The Cheeney Brothers (July 18, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/e791ea53-b60d-49c6-b251-c8f51fd6e5b0/artwork/poster" />
-  </programme>
-  <programme start="20261203115650 -0600" stop="20261203115952 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Two Dozen Roses by The Cheeney Brothers (November 17, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/30df1afc-16bc-485d-8f88-2c936a10c721/artwork/poster" />
-  </programme>
-  <programme start="20261203115952 -0600" stop="20261203120333 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Armadillo by Morning by The Cheeney Brothers (June 29, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/32e4d06a-1fc9-4a69-9ac6-a69a42925e50/artwork/poster" />
-  </programme>
-  <programme start="20261203120333 -0600" stop="20261203120852 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Friends in Low Places by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/ff5c0f5c-7583-45a0-b15c-00efc7e41624/artwork/poster" />
-  </programme>
-  <programme start="20261203120852 -0600" stop="20261203121237 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Drift Away by The Cheeney Brothers (June 29, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9b45e392-048b-4ae2-ade6-e8cfd0c7e359/artwork/poster" />
-  </programme>
-  <programme start="20261203121237 -0600" stop="20261203121653 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Margaritaville by The Cheeney Brothers (October 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d79ad961-38fe-4de7-a3c3-44bf6c8f9bb2/artwork/poster" />
-  </programme>
-  <programme start="20261203121653 -0600" stop="20261203122217 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Free Fallin’  by The Cheeney Brothers (August 31, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/e5cb27cd-0621-4a1e-b89e-835229c70658/artwork/poster" />
-  </programme>
-  <programme start="20261203122217 -0600" stop="20261203122603 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">SLOW DANCING IN THE DARK by The Cheeney Brothers (August 16, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/14a12533-d203-45fe-bfa7-52fb83a922d8/artwork/poster" />
-  </programme>
-  <programme start="20261203122603 -0600" stop="20261203123108 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Zombie by The Cheeney Brothers (June 14, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/a0ba0794-4e84-4c06-8811-7557aa979500/artwork/poster" />
-  </programme>
-  <programme start="20261203123108 -0600" stop="20261203123537 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Wagon Wheel by The Cheeney Brothers (September 12, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/bf6b4f35-3048-4379-aa01-57139f1f64b5/artwork/poster" />
-  </programme>
-  <programme start="20261203123537 -0600" stop="20261203124049 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">In My Blood by The Cheeney Brothers (May 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9f2bf364-a491-4dd3-8b82-2fdd7a559a54/artwork/poster" />
-  </programme>
-  <programme start="20261203124049 -0600" stop="20261203124532 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Give Me One Reason by The Cheeney Brothers (September 12, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/f1697ce3-3f78-49f8-85f4-18e08e5f6c47/artwork/poster" />
-  </programme>
-  <programme start="20261203124532 -0600" stop="20261203125212 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Hotel California by The Cheeney Brothers (June 14, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/3ca7218e-e53f-4e55-a2e7-ef3cd3157f27/artwork/poster" />
-  </programme>
-  <programme start="20261203125212 -0600" stop="20261203125726 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Mr. Brightside by The Cheeney Brothers (July 25, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/78f2154a-21c5-4dcd-a886-b3972c1b207a/artwork/poster" />
-  </programme>
-  <programme start="20261203125726 -0600" stop="20261203130210 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Mama, I’m Coming Home by The Cheeney Brothers (July 10, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/de346c6b-7c01-4e31-bffd-ab9c8649c3cd/artwork/poster" />
-  </programme>
-  <programme start="20261203130210 -0600" stop="20261203130611 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Mustang Sally by The Cheeney Brothers (May 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/98cc4b68-d021-4267-93a1-3d723baa3c95/artwork/poster" />
-  </programme>
-  <programme start="20261203130611 -0600" stop="20261203131113 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">You Say by The Cheeney Brothers (June 27, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/8d0be150-677d-4c38-9aa4-bed792da3fa0/artwork/poster" />
-  </programme>
-  <programme start="20261203131113 -0600" stop="20261203131548 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Watermelon Sugar by The Cheeney Brothers (October 4, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5a2dc4bb-96b8-4479-802d-e178bc3430e2/artwork/poster" />
-  </programme>
-  <programme start="20261203131548 -0600" stop="20261203132005 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">I'm Not The Devil by The Cheeney Brothers (November 17, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/59ec0dec-7062-4a25-8403-623f96d5e75b/artwork/poster" />
-  </programme>
-  <programme start="20261203132005 -0600" stop="20261203132410 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Southern Goodbyes by The Cheeney Brothers (August 16, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/c0ad8ad2-7471-44b2-8661-3405fb7a816b/artwork/poster" />
-  </programme>
-  <programme start="20261203132410 -0600" stop="20261203132736 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Prop Me up by the Jukebox (If I Die) by The Cheeney Brothers (May 10, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/463ec5c6-6743-421b-936d-4f63e15b72d6/artwork/poster" />
-  </programme>
-  <programme start="20261203132736 -0600" stop="20261203133045 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Runaway Train by The Cheeney Brothers (January 31, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/cf899c08-b3b0-4a44-ad34-088c6d26cbbe/artwork/poster" />
-  </programme>
-  <programme start="20261203133045 -0600" stop="20261203133457 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">We Are Young by The Cheeney Brothers (November 21, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/fdef7190-0002-4f8b-9d24-92e7803be509/artwork/poster" />
-  </programme>
-  <programme start="20261203133457 -0600" stop="20261203134050 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Purple Rain by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/70afe016-82a7-4614-b9ab-c4946016741c/artwork/poster" />
-  </programme>
-  <programme start="20261203134050 -0600" stop="20261203134534 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Let Her Cry by The Cheeney Brothers (November 21, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/89fa9f52-f198-4fef-a4f0-36b3f5c8958d/artwork/poster" />
-  </programme>
-  <programme start="20261203134534 -0600" stop="20261203134902 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (June 14,2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d128a0b3-1b07-4848-8f6c-a4a097e7f409/artwork/poster" />
-  </programme>
-  <programme start="20261203134902 -0600" stop="20261203135305 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Heavens To Betsy by The Cheeney Brothers (August 31, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/6d28ac91-36ea-4a49-bc2e-270689dbfa71/artwork/poster" />
-  </programme>
-  <programme start="20261203135305 -0600" stop="20261203135621 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">A Bar Song Tipsy by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9365b321-8a29-4cd6-8f8d-ebb0e205c811/artwork/poster" />
-  </programme>
-  <programme start="20261203135621 -0600" stop="20261203135932 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Amarillo By Morning by The Cheeney Brothers (October 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/11c1d115-f702-44e3-a129-b912bc1a3163/artwork/poster" />
-  </programme>
-  <programme start="20261203135932 -0600" stop="20261203140606 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">So Will I 100 Billion X by The Cheeney Brothers (January 31, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/213b58df-7fac-4dd4-ab47-420cdc6e5a6e/artwork/poster" />
-  </programme>
-  <programme start="20261203140606 -0600" stop="20261203141001 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Escape (The Pina Colada Song) by The Cheeney Brothers (September 5, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/1574f44a-7bda-4d9a-b12f-44fe2f7b52ec/artwork/poster" />
-  </programme>
-  <programme start="20261203141001 -0600" stop="20261203141355 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Beautiful Crazy by The Cheeney Brothers (September 12, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9da172fa-b0d6-4969-b201-f174e49e03cf/artwork/poster" />
-  </programme>
-  <programme start="20261203141355 -0600" stop="20261203141925 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (October 4, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d0ab6d57-8f8a-469d-824e-68d661049688/artwork/poster" />
-  </programme>
-  <programme start="20261203141925 -0600" stop="20261203142514 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Wonderwall by The Cheeney Brothers (August 1, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/fedd6372-3d67-4278-8964-8e17e63c1ea6/artwork/poster" />
-  </programme>
-  <programme start="20261203142514 -0600" stop="20261203143319 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Viva La Vida and Bad Habits by The Cheeney Brothers (September 5, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/0c6d9659-bce5-47a8-adac-5136379879de/artwork/poster" />
-  </programme>
-  <programme start="20261203143319 -0600" stop="20261203143802 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Southern Goodbyes by The Cheeney Brothers (February 8, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/e40f74d1-15b6-4f75-8a2a-66984c04696a/artwork/poster" />
-  </programme>
-  <programme start="20261203143802 -0600" stop="20261203144819 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Seminole Wind and Wagon Wheel by The Cheeney Brothers (March 21, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5b62c5ea-d086-47b7-821b-5b610a013c06/artwork/poster" />
-  </programme>
-  <programme start="20261203144819 -0600" stop="20261203145239 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Every Rose Has Its Thorn by The Cheeney Brothers (May 10, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/a3a2ae73-24c2-46d5-a56a-e805ff173bf5/artwork/poster" />
-  </programme>
-  <programme start="20261203145239 -0600" stop="20261203145706 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Faithfully by The Cheeney Brothers (July 18, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/f8fc043e-64b6-466b-9900-4150314951c7/artwork/poster" />
-  </programme>
-  <programme start="20261203145706 -0600" stop="20261203150132 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Drift Away by The Cheeney Brothers (November 17, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/cbcea7e2-b001-4a2f-9e28-37354d80c8dc/artwork/poster" />
-  </programme>
-  <programme start="20261203150132 -0600" stop="20261203150624 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">When You Say Nothing At All by The Cheeney Brothers (July 25, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/2477f394-360c-4ef7-afdd-9506fccc4aae/artwork/poster" />
-  </programme>
-  <programme start="20261203150624 -0600" stop="20261203151002 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">There Is a House in New Orleans by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d6a42934-6c2d-405e-a6e0-6e41187e56b0/artwork/poster" />
-  </programme>
-  <programme start="20261203151002 -0600" stop="20261203151357 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (October 18, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/66cd7695-43e6-4de1-8dbf-a882b38bfeec/artwork/poster" />
-  </programme>
-  <programme start="20261203151357 -0600" stop="20261203151842 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (June 27, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/b0ad475b-d336-48b2-9854-bc84d268a32a/artwork/poster" />
-  </programme>
-  <programme start="20261203151842 -0600" stop="20261203152245 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (July 10, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/69ed783b-eeb8-4ae6-8802-26dc58752492/artwork/poster" />
-  </programme>
-  <programme start="20261203152245 -0600" stop="20261203152633 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Fairytale by The Cheeney Brothers (October 25, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/7a004d0c-db66-494a-b5a6-935e3bb2c4fe/artwork/poster" />
-  </programme>
-  <programme start="20261203152633 -0600" stop="20261203153134 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">With You by Chase Cheeney (July 25, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/9f3fff3b-a6a0-46ab-94b3-265853a608c7/artwork/poster" />
-  </programme>
-  <programme start="20261203153134 -0600" stop="20261203153638 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Free Fallin’  by The Cheeney Brothers (June 20, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/54e81935-8b4f-4b19-926a-d9345ee59f1a/artwork/poster" />
-  </programme>
-  <programme start="20261203153638 -0600" stop="20261203154201 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Magic by The Cheeney Brothers (July 18, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5d5f9cb2-a61a-4ca1-b14d-d28f6d15e7f2/artwork/poster" />
-  </programme>
-  <programme start="20261203154201 -0600" stop="20261203154511 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Astray by The Cheeney Brothers (October 25, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/7f93b3ad-1a06-4e15-b010-b06278b1319a/artwork/poster" />
-  </programme>
-  <programme start="20261203154511 -0600" stop="20261203154921 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Suspicious Minds by The Cheeney Brothers (October 17, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/5ae4fda9-267f-4c67-97a0-efab572b07b4/artwork/poster" />
-  </programme>
-  <programme start="20261203154921 -0600" stop="20261203155239 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Amarillo by Morning by The Cheeney Brothers (November 29, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/c11d3879-77f5-4aa4-95a6-7a704e1c9aeb/artwork/poster" />
-  </programme>
-  <programme start="20261203155239 -0600" stop="20261203155645 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Mustang Sally by The Cheeney Brothers (February 8, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/bf9585e1-c914-4f00-b84a-2574c8d7e18e/artwork/poster" />
-  </programme>
-  <programme start="20261203155645 -0600" stop="20261203160131 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Yellow by The Cheeney Brothers (October 18, 2024)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/3889b637-9aa3-47bd-ae7c-66a1a3691848/artwork/poster" />
-  </programme>
-  <programme start="20261203160131 -0600" stop="20261203160718 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Unknown Song by The Cheeney Brothers (September 12, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/7136adb0-df7e-4a6f-ac70-0a99a2f2f737/artwork/poster" />
-  </programme>
-  <programme start="20261203160718 -0600" stop="20261203161151 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Folsom Prison Blues by The Cheeney Brothers (November 29, 2025)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/b193a416-ffe8-4433-bbc4-29940f56de43/artwork/poster" />
-  </programme>
-  <programme start="20261203161151 -0600" stop="20261203161727 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Friends in Low Places by The Cheeney Brothers (March 21, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/667b270e-8f0c-4578-b367-b4f6209dbb6f/artwork/poster" />
-  </programme>
-  <programme start="20261203161727 -0600" stop="20261203162047 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">Beautiful Crazy by The Cheeney Brothers (August 16, 2026)</title>
-    <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/api/programs/d072a399-9262-498d-922c-069f1e617fab/artwork/poster" />
-  </programme>
-  <programme start="20261203162047 -0600" stop="20261203162949 -0600" channel="C2.50.tunarr.com">
+  <programme start="20261210090000 -0600" stop="20261210100000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210110000 -0600" stop="20261210120000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210120000 -0600" stop="20261210130000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="C1.49.tunarr.com">
+    <title lang="en">djay CM TV</title>
+    <desc lang="en">djay CM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg" />
+  </programme>
+  <programme start="20261203162500 -0600" stop="20261203162949 -0600" channel="C2.50.tunarr.com">
     <title lang="en">Fool Around and Fell in Love and Every Rose Has It's Thorn by The Cheeney Brothers (March 21, 2026)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/api/programs/a2fe87d0-e0f4-4000-beb2-4b403271d962/artwork/poster" />
@@ -6531,47 +6036,497 @@
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/api/programs/0c6d9659-bce5-47a8-adac-5136379879de/artwork/poster" />
   </programme>
-  <programme start="20261203202420 -0600" stop="20261203210000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203202420 -0600" stop="20261203202903 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Southern Goodbyes by The Cheeney Brothers (February 8, 2025)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/e40f74d1-15b6-4f75-8a2a-66984c04696a/artwork/poster" />
   </programme>
-  <programme start="20261203210000 -0600" stop="20261203220000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203202903 -0600" stop="20261203203920 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Seminole Wind and Wagon Wheel by The Cheeney Brothers (March 21, 2026)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/5b62c5ea-d086-47b7-821b-5b610a013c06/artwork/poster" />
   </programme>
-  <programme start="20261203220000 -0600" stop="20261203230000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203203920 -0600" stop="20261203204340 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Every Rose Has Its Thorn by The Cheeney Brothers (May 10, 2024)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/a3a2ae73-24c2-46d5-a56a-e805ff173bf5/artwork/poster" />
   </programme>
-  <programme start="20261203230000 -0600" stop="20261204000000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203204340 -0600" stop="20261203204808 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Faithfully by The Cheeney Brothers (July 18, 2025)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/f8fc043e-64b6-466b-9900-4150314951c7/artwork/poster" />
   </programme>
-  <programme start="20261204000000 -0600" stop="20261204010000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203204808 -0600" stop="20261203205234 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Drift Away by The Cheeney Brothers (November 17, 2024)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/cbcea7e2-b001-4a2f-9e28-37354d80c8dc/artwork/poster" />
   </programme>
-  <programme start="20261204010000 -0600" stop="20261204020000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203205234 -0600" stop="20261203205725 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">When You Say Nothing At All by The Cheeney Brothers (July 25, 2026)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/2477f394-360c-4ef7-afdd-9506fccc4aae/artwork/poster" />
   </programme>
-  <programme start="20261204020000 -0600" stop="20261204030000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203205725 -0600" stop="20261203210103 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">There Is a House in New Orleans by The Cheeney Brothers (June 20, 2026)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/d6a42934-6c2d-405e-a6e0-6e41187e56b0/artwork/poster" />
   </programme>
-  <programme start="20261204030000 -0600" stop="20261204040000 -0600" channel="C2.50.tunarr.com">
-    <title lang="en">91.3 Ayclt FM TV</title>
+  <programme start="20261203210103 -0600" stop="20261203210458 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (October 18, 2024)</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
-    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
+    <icon src="http://tv.913aycltfm.com/api/programs/66cd7695-43e6-4de1-8dbf-a882b38bfeec/artwork/poster" />
   </programme>
-  <programme start="20261204040000 -0600" stop="20261204050000 -0600" channel="C2.50.tunarr.com">
+  <programme start="20261203210458 -0600" stop="20261203210944 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Yellow by The Cheeney Brothers (June 27, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/b0ad475b-d336-48b2-9854-bc84d268a32a/artwork/poster" />
+  </programme>
+  <programme start="20261203210944 -0600" stop="20261203211346 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (July 10, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/69ed783b-eeb8-4ae6-8802-26dc58752492/artwork/poster" />
+  </programme>
+  <programme start="20261203211346 -0600" stop="20261203211735 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Fairytale by The Cheeney Brothers (October 25, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/7a004d0c-db66-494a-b5a6-935e3bb2c4fe/artwork/poster" />
+  </programme>
+  <programme start="20261203211735 -0600" stop="20261203212235 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">With You by Chase Cheeney (July 25, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9f3fff3b-a6a0-46ab-94b3-265853a608c7/artwork/poster" />
+  </programme>
+  <programme start="20261203212235 -0600" stop="20261203212739 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Free Fallin’  by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/54e81935-8b4f-4b19-926a-d9345ee59f1a/artwork/poster" />
+  </programme>
+  <programme start="20261203212739 -0600" stop="20261203213302 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Magic by The Cheeney Brothers (July 18, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/5d5f9cb2-a61a-4ca1-b14d-d28f6d15e7f2/artwork/poster" />
+  </programme>
+  <programme start="20261203213302 -0600" stop="20261203213612 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Astray by The Cheeney Brothers (October 25, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/7f93b3ad-1a06-4e15-b010-b06278b1319a/artwork/poster" />
+  </programme>
+  <programme start="20261203213612 -0600" stop="20261203214022 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Suspicious Minds by The Cheeney Brothers (October 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/5ae4fda9-267f-4c67-97a0-efab572b07b4/artwork/poster" />
+  </programme>
+  <programme start="20261203214022 -0600" stop="20261203214341 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Amarillo by Morning by The Cheeney Brothers (November 29, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/c11d3879-77f5-4aa4-95a6-7a704e1c9aeb/artwork/poster" />
+  </programme>
+  <programme start="20261203214341 -0600" stop="20261203214746 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Mustang Sally by The Cheeney Brothers (February 8, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/bf9585e1-c914-4f00-b84a-2574c8d7e18e/artwork/poster" />
+  </programme>
+  <programme start="20261203214746 -0600" stop="20261203215232 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Yellow by The Cheeney Brothers (October 18, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/3889b637-9aa3-47bd-ae7c-66a1a3691848/artwork/poster" />
+  </programme>
+  <programme start="20261203215232 -0600" stop="20261203215819 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Unknown Song by The Cheeney Brothers (September 12, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/7136adb0-df7e-4a6f-ac70-0a99a2f2f737/artwork/poster" />
+  </programme>
+  <programme start="20261203215819 -0600" stop="20261203220253 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Folsom Prison Blues by The Cheeney Brothers (November 29, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/b193a416-ffe8-4433-bbc4-29940f56de43/artwork/poster" />
+  </programme>
+  <programme start="20261203220253 -0600" stop="20261203220828 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Friends in Low Places by The Cheeney Brothers (March 21, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/667b270e-8f0c-4578-b367-b4f6209dbb6f/artwork/poster" />
+  </programme>
+  <programme start="20261203220828 -0600" stop="20261203221149 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Beautiful Crazy by The Cheeney Brothers (August 16, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/d072a399-9262-498d-922c-069f1e617fab/artwork/poster" />
+  </programme>
+  <programme start="20261203221149 -0600" stop="20261203222050 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Fool Around and Fell in Love and Every Rose Has It's Thorn by The Cheeney Brothers (March 21, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/a2fe87d0-e0f4-4000-beb2-4b403271d962/artwork/poster" />
+  </programme>
+  <programme start="20261203222050 -0600" stop="20261203222437 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Drinkin’ Problem by The Cheeney Brothers (January 31, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/e04b9d46-a4fa-4de8-86fa-e68ec7d966be/artwork/poster" />
+  </programme>
+  <programme start="20261203222437 -0600" stop="20261203222934 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Yellow by The Cheeney Brothers (July 10, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/59f5d221-1257-4d2e-92d0-6c23e488d480/artwork/poster" />
+  </programme>
+  <programme start="20261203222934 -0600" stop="20261203223312 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Runaway Train by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/62eda580-b1fa-422f-9e8f-81dde8d57a87/artwork/poster" />
+  </programme>
+  <programme start="20261203223312 -0600" stop="20261203223826 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Every Rose Has It's Thorn by The Cheeney Brothers (January 2, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/4e50e2b5-f104-447f-b083-caea8f0d7431/artwork/poster" />
+  </programme>
+  <programme start="20261203223826 -0600" stop="20261203224403 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Snow by Chase H. Cheeney (October 25, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/6a279fcc-36b6-48c7-b5a9-bb767c3d7816/artwork/poster" />
+  </programme>
+  <programme start="20261203224403 -0600" stop="20261203224822 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Drift Away by The Cheeney Brothers (May 4, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/0ee2a8cc-23a3-42dd-9961-cb83bd8dd419/artwork/poster" />
+  </programme>
+  <programme start="20261203224822 -0600" stop="20261203225254 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">She Will Be Loved by The Cheeney Brothers (August 16, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9e9be567-39fd-40bc-b488-1f32f8f9b2ee/artwork/poster" />
+  </programme>
+  <programme start="20261203225254 -0600" stop="20261203225643 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Keep Your Hands To Yourself by The Cheeney Brothers (August 1, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/eca387c4-3542-460c-84f1-6d3739091202/artwork/poster" />
+  </programme>
+  <programme start="20261203225643 -0600" stop="20261203230015 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">A Bar Song (Tipsy) by The Cheeney Brothers (May 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/58d3692e-0a30-4387-be91-c7a7e5849139/artwork/poster" />
+  </programme>
+  <programme start="20261203230015 -0600" stop="20261203230320 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Head Over Boots by The Cheeney Brothers (October 18, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/8d2a6121-1439-4c7b-8d12-19886b59aa86/artwork/poster" />
+  </programme>
+  <programme start="20261203230320 -0600" stop="20261203230740 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Wonderwall by The Cheeney Brothers (September 5, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/4e2b6b8c-d1d2-4d83-b0e9-ac347191da65/artwork/poster" />
+  </programme>
+  <programme start="20261203230740 -0600" stop="20261203231111 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Bad Moon Rising by The Cheeney Brothers (June 27, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/bfce4d1c-ca91-4d90-9e32-b8914f989fca/artwork/poster" />
+  </programme>
+  <programme start="20261203231111 -0600" stop="20261203231649 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Free Bird by The Cheeney Brothers (June 29, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/97e69018-cadd-404f-ad0f-cea7aa1b2d13/artwork/poster" />
+  </programme>
+  <programme start="20261203231649 -0600" stop="20261203232318 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Sign of the Times by The Cheeney Brothers (January 2, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/3c2a3c84-1cba-40f2-b6ed-6061ec0e7597/artwork/poster" />
+  </programme>
+  <programme start="20261203232318 -0600" stop="20261203232958 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Snow by Chase H. Cheeney (January 2, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/ecf7d057-fede-4d15-a506-5579603ade6f/artwork/poster" />
+  </programme>
+  <programme start="20261203232958 -0600" stop="20261203233403 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Drift Away by The Cheeney Brothers (August 1, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/72562156-dbf9-4d39-be17-d37945dd9495/artwork/poster" />
+  </programme>
+  <programme start="20261203233403 -0600" stop="20261203233853 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">When You Say Nothing At All by The Cheeney Brothers (July 18, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/e791ea53-b60d-49c6-b251-c8f51fd6e5b0/artwork/poster" />
+  </programme>
+  <programme start="20261203233853 -0600" stop="20261203234155 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Two Dozen Roses by The Cheeney Brothers (November 17, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/30df1afc-16bc-485d-8f88-2c936a10c721/artwork/poster" />
+  </programme>
+  <programme start="20261203234155 -0600" stop="20261203234535 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Armadillo by Morning by The Cheeney Brothers (June 29, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/32e4d06a-1fc9-4a69-9ac6-a69a42925e50/artwork/poster" />
+  </programme>
+  <programme start="20261203234535 -0600" stop="20261203235054 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Friends in Low Places by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/ff5c0f5c-7583-45a0-b15c-00efc7e41624/artwork/poster" />
+  </programme>
+  <programme start="20261203235054 -0600" stop="20261203235439 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Drift Away by The Cheeney Brothers (June 29, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9b45e392-048b-4ae2-ade6-e8cfd0c7e359/artwork/poster" />
+  </programme>
+  <programme start="20261203235439 -0600" stop="20261203235856 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Margaritaville by The Cheeney Brothers (October 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/d79ad961-38fe-4de7-a3c3-44bf6c8f9bb2/artwork/poster" />
+  </programme>
+  <programme start="20261203235856 -0600" stop="20261204000419 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Free Fallin’  by The Cheeney Brothers (August 31, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/e5cb27cd-0621-4a1e-b89e-835229c70658/artwork/poster" />
+  </programme>
+  <programme start="20261204000419 -0600" stop="20261204000806 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">SLOW DANCING IN THE DARK by The Cheeney Brothers (August 16, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/14a12533-d203-45fe-bfa7-52fb83a922d8/artwork/poster" />
+  </programme>
+  <programme start="20261204000806 -0600" stop="20261204001311 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Zombie by The Cheeney Brothers (June 14, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/a0ba0794-4e84-4c06-8811-7557aa979500/artwork/poster" />
+  </programme>
+  <programme start="20261204001311 -0600" stop="20261204001740 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Wagon Wheel by The Cheeney Brothers (September 12, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/bf6b4f35-3048-4379-aa01-57139f1f64b5/artwork/poster" />
+  </programme>
+  <programme start="20261204001740 -0600" stop="20261204002252 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">In My Blood by The Cheeney Brothers (May 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9f2bf364-a491-4dd3-8b82-2fdd7a559a54/artwork/poster" />
+  </programme>
+  <programme start="20261204002252 -0600" stop="20261204002734 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Give Me One Reason by The Cheeney Brothers (September 12, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/f1697ce3-3f78-49f8-85f4-18e08e5f6c47/artwork/poster" />
+  </programme>
+  <programme start="20261204002734 -0600" stop="20261204003414 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Hotel California by The Cheeney Brothers (June 14, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/3ca7218e-e53f-4e55-a2e7-ef3cd3157f27/artwork/poster" />
+  </programme>
+  <programme start="20261204003414 -0600" stop="20261204003929 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Mr. Brightside by The Cheeney Brothers (July 25, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/78f2154a-21c5-4dcd-a886-b3972c1b207a/artwork/poster" />
+  </programme>
+  <programme start="20261204003929 -0600" stop="20261204004412 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Mama, I’m Coming Home by The Cheeney Brothers (July 10, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/de346c6b-7c01-4e31-bffd-ab9c8649c3cd/artwork/poster" />
+  </programme>
+  <programme start="20261204004412 -0600" stop="20261204004813 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Mustang Sally by The Cheeney Brothers (May 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/98cc4b68-d021-4267-93a1-3d723baa3c95/artwork/poster" />
+  </programme>
+  <programme start="20261204004813 -0600" stop="20261204005316 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">You Say by The Cheeney Brothers (June 27, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/8d0be150-677d-4c38-9aa4-bed792da3fa0/artwork/poster" />
+  </programme>
+  <programme start="20261204005316 -0600" stop="20261204005750 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Watermelon Sugar by The Cheeney Brothers (October 4, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/5a2dc4bb-96b8-4479-802d-e178bc3430e2/artwork/poster" />
+  </programme>
+  <programme start="20261204005750 -0600" stop="20261204010208 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">I'm Not The Devil by The Cheeney Brothers (November 17, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/59ec0dec-7062-4a25-8403-623f96d5e75b/artwork/poster" />
+  </programme>
+  <programme start="20261204010208 -0600" stop="20261204010613 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Southern Goodbyes by The Cheeney Brothers (August 16, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/c0ad8ad2-7471-44b2-8661-3405fb7a816b/artwork/poster" />
+  </programme>
+  <programme start="20261204010613 -0600" stop="20261204010938 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Prop Me up by the Jukebox (If I Die) by The Cheeney Brothers (May 10, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/463ec5c6-6743-421b-936d-4f63e15b72d6/artwork/poster" />
+  </programme>
+  <programme start="20261204010938 -0600" stop="20261204011248 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Runaway Train by The Cheeney Brothers (January 31, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/cf899c08-b3b0-4a44-ad34-088c6d26cbbe/artwork/poster" />
+  </programme>
+  <programme start="20261204011248 -0600" stop="20261204011659 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">We Are Young by The Cheeney Brothers (November 21, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/fdef7190-0002-4f8b-9d24-92e7803be509/artwork/poster" />
+  </programme>
+  <programme start="20261204011659 -0600" stop="20261204012253 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Purple Rain by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/70afe016-82a7-4614-b9ab-c4946016741c/artwork/poster" />
+  </programme>
+  <programme start="20261204012253 -0600" stop="20261204012737 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Let Her Cry by The Cheeney Brothers (November 21, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/89fa9f52-f198-4fef-a4f0-36b3f5c8958d/artwork/poster" />
+  </programme>
+  <programme start="20261204012737 -0600" stop="20261204013105 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (June 14,2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/d128a0b3-1b07-4848-8f6c-a4a097e7f409/artwork/poster" />
+  </programme>
+  <programme start="20261204013105 -0600" stop="20261204013508 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Heavens To Betsy by The Cheeney Brothers (August 31, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/6d28ac91-36ea-4a49-bc2e-270689dbfa71/artwork/poster" />
+  </programme>
+  <programme start="20261204013508 -0600" stop="20261204013823 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">A Bar Song Tipsy by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9365b321-8a29-4cd6-8f8d-ebb0e205c811/artwork/poster" />
+  </programme>
+  <programme start="20261204013823 -0600" stop="20261204014135 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Amarillo By Morning by The Cheeney Brothers (October 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/11c1d115-f702-44e3-a129-b912bc1a3163/artwork/poster" />
+  </programme>
+  <programme start="20261204014135 -0600" stop="20261204014808 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">So Will I 100 Billion X by The Cheeney Brothers (January 31, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/213b58df-7fac-4dd4-ab47-420cdc6e5a6e/artwork/poster" />
+  </programme>
+  <programme start="20261204014808 -0600" stop="20261204015203 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Escape (The Pina Colada Song) by The Cheeney Brothers (September 5, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/1574f44a-7bda-4d9a-b12f-44fe2f7b52ec/artwork/poster" />
+  </programme>
+  <programme start="20261204015203 -0600" stop="20261204015557 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Beautiful Crazy by The Cheeney Brothers (September 12, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9da172fa-b0d6-4969-b201-f174e49e03cf/artwork/poster" />
+  </programme>
+  <programme start="20261204015557 -0600" stop="20261204020127 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Yellow by The Cheeney Brothers (October 4, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/d0ab6d57-8f8a-469d-824e-68d661049688/artwork/poster" />
+  </programme>
+  <programme start="20261204020127 -0600" stop="20261204020716 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Wonderwall by The Cheeney Brothers (August 1, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/fedd6372-3d67-4278-8964-8e17e63c1ea6/artwork/poster" />
+  </programme>
+  <programme start="20261204020716 -0600" stop="20261204021521 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Viva La Vida and Bad Habits by The Cheeney Brothers (September 5, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/0c6d9659-bce5-47a8-adac-5136379879de/artwork/poster" />
+  </programme>
+  <programme start="20261204021521 -0600" stop="20261204022005 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Southern Goodbyes by The Cheeney Brothers (February 8, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/e40f74d1-15b6-4f75-8a2a-66984c04696a/artwork/poster" />
+  </programme>
+  <programme start="20261204022005 -0600" stop="20261204023021 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Seminole Wind and Wagon Wheel by The Cheeney Brothers (March 21, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/5b62c5ea-d086-47b7-821b-5b610a013c06/artwork/poster" />
+  </programme>
+  <programme start="20261204023021 -0600" stop="20261204023442 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Every Rose Has Its Thorn by The Cheeney Brothers (May 10, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/a3a2ae73-24c2-46d5-a56a-e805ff173bf5/artwork/poster" />
+  </programme>
+  <programme start="20261204023442 -0600" stop="20261204023909 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Faithfully by The Cheeney Brothers (July 18, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/f8fc043e-64b6-466b-9900-4150314951c7/artwork/poster" />
+  </programme>
+  <programme start="20261204023909 -0600" stop="20261204024335 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Drift Away by The Cheeney Brothers (November 17, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/cbcea7e2-b001-4a2f-9e28-37354d80c8dc/artwork/poster" />
+  </programme>
+  <programme start="20261204024335 -0600" stop="20261204024827 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">When You Say Nothing At All by The Cheeney Brothers (July 25, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/2477f394-360c-4ef7-afdd-9506fccc4aae/artwork/poster" />
+  </programme>
+  <programme start="20261204024827 -0600" stop="20261204025204 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">There Is a House in New Orleans by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/d6a42934-6c2d-405e-a6e0-6e41187e56b0/artwork/poster" />
+  </programme>
+  <programme start="20261204025204 -0600" stop="20261204025559 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (October 18, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/66cd7695-43e6-4de1-8dbf-a882b38bfeec/artwork/poster" />
+  </programme>
+  <programme start="20261204025559 -0600" stop="20261204030045 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Yellow by The Cheeney Brothers (June 27, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/b0ad475b-d336-48b2-9854-bc84d268a32a/artwork/poster" />
+  </programme>
+  <programme start="20261204030045 -0600" stop="20261204030447 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">The Devil Went Down To Georgia by The Cheeney Brothers (July 10, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/69ed783b-eeb8-4ae6-8802-26dc58752492/artwork/poster" />
+  </programme>
+  <programme start="20261204030447 -0600" stop="20261204030836 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Fairytale by The Cheeney Brothers (October 25, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/7a004d0c-db66-494a-b5a6-935e3bb2c4fe/artwork/poster" />
+  </programme>
+  <programme start="20261204030836 -0600" stop="20261204031336 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">With You by Chase Cheeney (July 25, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/9f3fff3b-a6a0-46ab-94b3-265853a608c7/artwork/poster" />
+  </programme>
+  <programme start="20261204031336 -0600" stop="20261204031840 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Free Fallin’  by The Cheeney Brothers (June 20, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/54e81935-8b4f-4b19-926a-d9345ee59f1a/artwork/poster" />
+  </programme>
+  <programme start="20261204031840 -0600" stop="20261204032403 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Magic by The Cheeney Brothers (July 18, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/5d5f9cb2-a61a-4ca1-b14d-d28f6d15e7f2/artwork/poster" />
+  </programme>
+  <programme start="20261204032403 -0600" stop="20261204032713 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Astray by The Cheeney Brothers (October 25, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/7f93b3ad-1a06-4e15-b010-b06278b1319a/artwork/poster" />
+  </programme>
+  <programme start="20261204032713 -0600" stop="20261204033123 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Suspicious Minds by The Cheeney Brothers (October 17, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/5ae4fda9-267f-4c67-97a0-efab572b07b4/artwork/poster" />
+  </programme>
+  <programme start="20261204033123 -0600" stop="20261204033442 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Amarillo by Morning by The Cheeney Brothers (November 29, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/c11d3879-77f5-4aa4-95a6-7a704e1c9aeb/artwork/poster" />
+  </programme>
+  <programme start="20261204033442 -0600" stop="20261204033847 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Mustang Sally by The Cheeney Brothers (February 8, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/bf9585e1-c914-4f00-b84a-2574c8d7e18e/artwork/poster" />
+  </programme>
+  <programme start="20261204033847 -0600" stop="20261204034333 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Yellow by The Cheeney Brothers (October 18, 2024)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/3889b637-9aa3-47bd-ae7c-66a1a3691848/artwork/poster" />
+  </programme>
+  <programme start="20261204034333 -0600" stop="20261204034920 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Unknown Song by The Cheeney Brothers (September 12, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/7136adb0-df7e-4a6f-ac70-0a99a2f2f737/artwork/poster" />
+  </programme>
+  <programme start="20261204034920 -0600" stop="20261204035354 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Folsom Prison Blues by The Cheeney Brothers (November 29, 2025)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/b193a416-ffe8-4433-bbc4-29940f56de43/artwork/poster" />
+  </programme>
+  <programme start="20261204035354 -0600" stop="20261204035929 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Friends in Low Places by The Cheeney Brothers (March 21, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/667b270e-8f0c-4578-b367-b4f6209dbb6f/artwork/poster" />
+  </programme>
+  <programme start="20261204035929 -0600" stop="20261204040250 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">Beautiful Crazy by The Cheeney Brothers (August 16, 2026)</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/api/programs/d072a399-9262-498d-922c-069f1e617fab/artwork/poster" />
+  </programme>
+  <programme start="20261204040250 -0600" stop="20261204050000 -0600" channel="C2.50.tunarr.com">
     <title lang="en">91.3 Ayclt FM TV</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
@@ -7311,52 +7266,52 @@
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="C2.50.tunarr.com">
+  <programme start="20261210080000 -0600" stop="20261210090000 -0600" channel="C2.50.tunarr.com">
     <title lang="en">91.3 Ayclt FM TV</title>
     <desc lang="en">91.3 Ayclt FM TV</desc>
     <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203082500 -0600" stop="20261203090000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210090000 -0600" stop="20261210100000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203090000 -0600" stop="20261203100000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203100000 -0600" stop="20261203110000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210110000 -0600" stop="20261210120000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203110000 -0600" stop="20261203120000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210120000 -0600" stop="20261210130000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203130000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203140000 -0600" stop="20261203150000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203150000 -0600" stop="20261203160000 -0600" channel="GamingCentralRadio">
-    <title lang="en">Gaming Central Radio</title>
-    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
-    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="C2.50.tunarr.com">
+    <title lang="en">91.3 Ayclt FM TV</title>
+    <desc lang="en">91.3 Ayclt FM TV</desc>
+    <icon src="http://tv.913aycltfm.com/images/uploads/6e24a929-9fc8-46d6-8d53-f3dd2ebee60c.png" />
   </programme>
-  <programme start="20261203160000 -0600" stop="20261203170000 -0600" channel="GamingCentralRadio">
+  <programme start="20261203162500 -0600" stop="20261203170000 -0600" channel="GamingCentralRadio">
     <title lang="en">Gaming Central Radio</title>
     <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
@@ -8156,7 +8111,47 @@
     <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
   </programme>
-  <programme start="20261210080000 -0600" stop="20261210082500 -0600" channel="GamingCentralRadio">
+  <programme start="20261210080000 -0600" stop="20261210090000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210090000 -0600" stop="20261210100000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210100000 -0600" stop="20261210110000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210110000 -0600" stop="20261210120000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210120000 -0600" stop="20261210130000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210150000 -0600" stop="20261210160000 -0600" channel="GamingCentralRadio">
+    <title lang="en">Gaming Central Radio</title>
+    <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
+    <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
+  </programme>
+  <programme start="20261210160000 -0600" stop="20261210162500 -0600" channel="GamingCentralRadio">
     <title lang="en">Gaming Central Radio</title>
     <desc lang="en">Your game, our community. Gaming Central, for gamers and music together!</desc>
     <icon src="https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png" />
