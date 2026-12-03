@@ -196,11 +196,15 @@ def parse_tunarr_m3u(content):
         icon = attributes.get("tvg-logo", "")
         if not any(not line.strip().startswith("#") for line in block[1:]):
             raise RuntimeError(f"Tunarr channel {channel_id} has no stream URL.")
-        # Preserve an explicit Tunarr channel number of 2. Other Tunarr
-        # channels remain automatically numbered 2.1 through 2.9, then 3.1,
-        # 3.2, etc., in feed order.
-        channel_number = len(entries) + 1
-        display_number = "2" if attributes.get("tvg-chno", "").strip() == "2" else f"{2 + (channel_number - 1) // 9}.{(channel_number - 1) % 9 + 1}"
+        # Keep djay CM TV on channel 2. Number every other Tunarr
+        # channel sequentially from 2.1, then 2.2 ... 2.9, 3.1, etc.
+        if name.strip().casefold() == "djay cm tv":
+            display_number = "2"
+        else:
+            channel_number = 1 + sum(
+                item["display"] != "2" for item in entries
+            )
+            display_number = f"{2 + (channel_number - 1) // 9}.{(channel_number - 1) % 9 + 1}"
         if re.search(r'tvg-chno="[^"]*"', block[0]):
             block[0] = re.sub(r'tvg-chno="[^"]*"', f'tvg-chno="{display_number}"', block[0], count=1)
         else:
