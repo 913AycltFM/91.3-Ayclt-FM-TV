@@ -56,9 +56,9 @@ jobs:
           assert channels[1]["display"] == "2.2"
           assert 'tvg-chno="2.1"' in channels[0]["m3u_block"][0]
           assert 'tvg-chno="2.2"' in channels[1]["m3u_block"][0]
-          many = parse_tunarr_m3u("\\n".join(
+          many = parse_tunarr_m3u("\n".join(
               ["#EXTM3U"] + [
-                  f'#EXTINF:-1 tvg-id="test-{i}" tvg-name="TV {i}" tvg-chno="99",TV {i}\\nhttps://example.com/{i}.m3u8'
+                  f'#EXTINF:-1 tvg-id="test-{i}" tvg-name="TV {i}" tvg-chno="99",TV {i}\nhttps://example.com/{i}.m3u8'
                   for i in range(1, 11)
               ]
           ))
