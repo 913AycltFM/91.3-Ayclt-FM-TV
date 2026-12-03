@@ -20,6 +20,7 @@ TUNARR_M3U_URL = "http://tv.913aycltfm.com/api/channels.m3u"
 TUNARR_XMLTV_URL = "http://tv.913aycltfm.com/api/xmltv.xml"
 PLAYLIST_OUTPUT = "91.3_Ayclt_FM_radio_playlist.m3u"
 RADIO_CHANNEL_IDS = {"913AycltFM", "913AycltFMHD2", "913AycltFMHD3", "913AycltFMHD4", "GamingCentralRadio", "913AycltFMLiveStudioCam", "913AycltFMMobileStudioCam"}
+TUNARR_CHANNEL_NUMBER_OVERRIDES = {"C1.49.tunarr.com": "2"}
 
 STATIONS = {
     "913AycltFM": "91.3_ayclt_fm",
@@ -196,7 +197,13 @@ def parse_tunarr_m3u(content):
         icon = attributes.get("tvg-logo", "")
         if not any(not line.strip().startswith("#") for line in block[1:]):
             raise RuntimeError(f"Tunarr channel {channel_id} has no stream URL.")
-        entries.append({"id": channel_id, "display": attributes.get("tvg-chno", "") or name, "name": name, "description": name, "icon": icon, "background": icon, "source": "tunarr", "m3u_block": block})
+        display_number = TUNARR_CHANNEL_NUMBER_OVERRIDES.get(channel_id, attributes.get("tvg-chno", "") or name)
+        if channel_id in TUNARR_CHANNEL_NUMBER_OVERRIDES:
+            if re.search(r'tvg-chno="[^"]*"', block[0]):
+                block[0] = re.sub(r'tvg-chno="[^"]*"', f'tvg-chno="{display_number}"', block[0], count=1)
+            else:
+                block[0] = block[0].replace(",", f' tvg-chno="{display_number}",', 1)
+        entries.append({"id": channel_id, "display": display_number, "name": name, "description": name, "icon": icon, "background": icon, "source": "tunarr", "m3u_block": block})
     if not entries:
         raise RuntimeError("Tunarr M3U contains no #EXTINF channel entries.")
     ids = [item["id"] for item in entries]
