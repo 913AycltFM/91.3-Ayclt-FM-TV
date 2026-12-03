@@ -5,6 +5,10 @@ on:
     # Every 5 minutes, offset from the calendar workflow.
     - cron: "*/5 * * * *"
   workflow_dispatch:
+  pull_request:
+    paths:
+      - "generate_epg.py"
+      - ".github/workflows/update-epg.yml"
   push:
     branches:
       - main
@@ -21,7 +25,40 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  syntax-check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pull request
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check Python syntax
+        run: python -m py_compile generate_epg.py
+      - name: Test Tunarr M3U discovery
+        run: |
+          python - <<'PY'
+          from generate_epg import parse_tunarr_m3u
+
+          sample = """#EXTM3U
+          #EXTINF:-1 tvg-id="C1.49.tunarr.com" tvg-name="djay CM TV" tvg-logo="https://example.com/logo.jpg" tvg-chno="2" group-title="TV",djay CM TV
+          https://example.com/stream.m3u8
+          #EXTINF:-1 tvg-id="C1.50.tunarr.com" tvg-name="Second TV" tvg-chno="3" group-title="TV",Second TV
+          https://example.com/second.m3u8
+          """
+          channels = parse_tunarr_m3u(sample)
+          assert [channel["id"] for channel in channels] == ["C1.49.tunarr.com", "C1.50.tunarr.com"]
+          assert channels[0]["display"] == "2"
+          assert channels[1]["name"] == "Second TV"
+          print("Tunarr M3U discovery test passed for two channels.")
+          PY
+
   update-epg:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
