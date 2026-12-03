@@ -6,6 +6,8 @@ on:
     - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - "generate_epg.py"
       - "91.3_Ayclt_FM_radio_playlist.m3u"
@@ -154,7 +156,7 @@ jobs:
               sign_char = "+" if offset[0] == "+" else "-"
               return f"{dt[:4]}-{dt[4:6]}-{dt[6:8]}T{dt[8:10]}:{dt[10:12]}:{dt[12:14]}{sign_char}{offset[1:3]}:{offset[3:5]}"
 
-          live_json = {(item.get("channel_id"), item.get("start"), item.get("end"), item.get("title")) for item in data if item.get("live") is True}
+          live_json = {(item.get("channel_id"), item.get("start"), item.get("end"), item.get("title")) for item in data if item.get("live") is True and item.get("channel_id") in expected_radio}
           live_xml = set()
 
           for programme in xml_programmes:
@@ -162,9 +164,10 @@ jobs:
               category = programme.find("category")
               subtitle = programme.find("sub-title")
               title = (programme.findtext("title") or "").strip()
-              has_live_metadata = live_tag is not None or category is not None or subtitle is not None
+              is_radio_channel = programme.get("channel") in expected_radio
+              has_live_metadata = is_radio_channel and (live_tag is not None or category is not None or subtitle is not None)
 
-              if live_tag is not None:
+              if is_radio_channel and live_tag is not None:
                   if category is None or (category.text or "").strip().casefold() != "radio show":
                       raise SystemExit("A <live/> programme is missing category=LIVE.")
                   if subtitle is None or (subtitle.text or "").strip().upper() != "LIVE":
