@@ -580,6 +580,9 @@ def fill_schedule_gaps(channel, events, start_time, end_time):
             add_filler_blocks(result, channel, current, event["start"])
         if event["end"] > current:
             event["start"] = max(event["start"], current)
+            if event.get("source_xml") is not None:
+                event["source_xml"].set("start", xmltv_datetime(event["start"]))
+                event["source_xml"].set("stop", xmltv_datetime(event["end"]))
             result.append(event)
             current = event["end"]
     if current < end_time:
