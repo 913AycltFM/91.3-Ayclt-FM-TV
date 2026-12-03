@@ -19,7 +19,7 @@ This repository publishes a combined IPTV playlist and electronic programme guid
 
 The Live Studio Cam and Mobile Studio Cam are separate guide channels, but both mirror the main 91.3 Ayclt FM schedule and use the main station artwork.
 
-Tunarr TV channels are discovered automatically from `http://tv.913aycltfm.com/api/channels.m3u`. Their programme data is imported from `http://tv.913aycltfm.com/api/xmltv.xml`. New or removed Tunarr channels are reflected in the generated playlist and guides on the next successful run. Tunarr channel display numbers are assigned automatically in feed order: 2.1 through 2.9, then 3.1, 3.2, and onward. An explicit source `tvg-chno="2"` is preserved as channel 2; other source channel numbers are replaced with the automatic sequence.
+Tunarr TV channels are discovered automatically from `http://tv.913aycltfm.com/api/channels.m3u`. Their programme data is imported from `http://tv.913aycltfm.com/api/xmltv.xml`. New or removed Tunarr channels are reflected in the generated playlist and guides on the next successful run. The `djay CM TV` channel is fixed at display number `2`. All other Tunarr channels are numbered automatically in feed order starting at `2.1`, then `2.2` through `2.9`, followed by `3.1`, `3.2`, and onward. Source channel numbers are replaced by this rule.
 
 ## Playlist and guide links
 
