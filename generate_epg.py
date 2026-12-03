@@ -209,6 +209,15 @@ def parse_tunarr_m3u(content):
             block[0] = re.sub(r'tvg-chno="[^"]*"', f'tvg-chno="{display_number}"', block[0], count=1)
         else:
             block[0] = block[0].replace(",", f' tvg-chno="{display_number}",', 1)
+        # Use Tunarr's numeric live HLS endpoint for each imported channel.
+        # Stream endpoint IDs are sequential (2, 3, 4, ...), independent
+        # of the display numbers assigned above (2, 2.1, 2.2, ...).
+        stream_id = len(entries) + 2
+        stream_url = f"http://tv.913aycltfm.com/stream/channels/{stream_id}.m3u8"
+        block = [
+            stream_url if not line.strip().startswith("#") else line
+            for line in block
+        ]
         entries.append({"id": channel_id, "display": display_number, "name": name, "description": name, "icon": icon, "background": icon, "source": "tunarr", "m3u_block": block})
     if not entries:
         raise RuntimeError("Tunarr M3U contains no #EXTINF channel entries.")
