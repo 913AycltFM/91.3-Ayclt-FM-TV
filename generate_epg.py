@@ -8,6 +8,7 @@ from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 import time
 import ssl
+import re
 from pathlib import Path
 
 AZURACAST_BASE_URL = "https://radio.913aycltfm.com"
@@ -15,7 +16,10 @@ TIMEZONE = ZoneInfo("America/Chicago")
 DAYS_AHEAD = 7
 XML_OUTPUT = "91.3_Ayclt_FM_radio_guide.xml"
 JSON_OUTPUT = "epg.json"
+TUNARR_M3U_URL = "http://tv.913aycltfm.com/api/channels.m3u"
 TUNARR_XMLTV_URL = "http://tv.913aycltfm.com/api/xmltv.xml"
+PLAYLIST_OUTPUT = "91.3_Ayclt_FM_radio_playlist.m3u"
+RADIO_CHANNEL_IDS = {"913AycltFM", "913AycltFMHD2", "913AycltFMHD3", "913AycltFMHD4", "GamingCentralRadio", "913AycltFMLiveStudioCam", "913AycltFMMobileStudioCam"}
 
 STATIONS = {
     "913AycltFM": "91.3_ayclt_fm",
@@ -36,7 +40,6 @@ CHANNELS = [
     {"id": "GamingCentralRadio", "display": "1.5", "name": "Gaming Central Radio", "description": "Your game, our community. Gaming Central, for gamers and music together!", "icon": "https://radio.913aycltfm.com/static/uploads/gaming_central_radio/album_art.1794878937.png", "background": "https://radio.913aycltfm.com/static/uploads/gaming_central_radio/background.1793638432.png"},
     {"id": "913AycltFMLiveStudioCam", "display": "1.6", "name": "91.3 Ayclt FM Live Studio Cam", "description": "La Marque TX #1 Hit Music Station", "icon": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/album_art.1794485401.png", "background": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg"},
     {"id": "913AycltFMMobileStudioCam", "display": "1.7", "name": "91.3 Ayclt FM Mobile Studio Cam", "description": "La Marque TX #1 Hit Music Station", "icon": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/album_art.1794485401.png", "background": "https://radio.913aycltfm.com/static/uploads/91.3_ayclt_fm/background.1794491246.jpg"},
-    {"id": "C1.49.tunarr.com", "display": "2", "name": "djay CM TV", "description": "djay CM TV", "icon": "http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg", "background": "http://tv.913aycltfm.com/images/uploads/d18ecc6e-c292-4581-9873-dba3122b2a49.jpg"},
 ]
 
 def fetch_json(url):
@@ -155,67 +158,122 @@ def parse_xmltv_datetime(value):
         return None
 
 
-def fetch_tunarr_schedule(minimum, maximum):
-    """Import the Tunarr XMLTV schedule without rewriting its rich programme metadata."""
-    request = Request(TUNARR_XMLTV_URL, headers={
-        "User-Agent": "91.3-Ayclt-FM-EPG/1.3",
-        "Cache-Control": "no-cache, no-store, max-age=0",
-        "Pragma": "no-cache",
-        "Accept": "application/xml,text/xml,*/*",
-        "Connection": "close",
-    })
+def fetch_text(url, accept):
+    request = Request(url, headers={"User-Agent": "91.3-Ayclt-FM-EPG/1.4", "Cache-Control": "no-cache, no-store, max-age=0", "Pragma": "no-cache", "Accept": accept, "Connection": "close"})
     last_error = None
     for attempt in range(1, 4):
         try:
-            print(f"Fetching Tunarr XMLTV (attempt {attempt}/3): {TUNARR_XMLTV_URL}")
+            print(f"Fetching Tunarr feed (attempt {attempt}/3): {url}")
             with urlopen(request, timeout=60) as response:
-                root = ET.fromstring(response.read())
-            break
-        except (HTTPError, URLError, TimeoutError, ConnectionError, OSError, ET.ParseError) as error:
+                return response.read().decode("utf-8-sig")
+        except (HTTPError, URLError, TimeoutError, ConnectionError, OSError) as error:
             last_error = error
             if attempt == 3:
-                raise RuntimeError(f"Tunarr XMLTV request failed after 3 attempts: {TUNARR_XMLTV_URL}") from last_error
-            delay = 5 * attempt
-            print(f"Tunarr XMLTV request failed: {type(error).__name__}: {error}. Retrying in {delay}s...")
-            time.sleep(delay)
+                raise RuntimeError(f"Tunarr feed request failed after 3 attempts: {url}") from last_error
+            time.sleep(5 * attempt)
+    raise RuntimeError(f"Tunarr feed request failed: {url}") from last_error
 
-    channel_id = "C1.49.tunarr.com"
-    channel_found = any(item.get("id") == channel_id for item in root.findall("channel"))
-    if not channel_found:
-        raise RuntimeError(f"Tunarr XMLTV does not contain required channel {channel_id}.")
 
-    channel_name = "djay CM TV"
-    events = []
+def parse_tunarr_m3u(content):
+    """Parse channel metadata and preserve each original stream entry."""
+    lines, entries, index = content.splitlines(), [], 0
+    while index < len(lines):
+        if not lines[index].strip().startswith("#EXTINF:"):
+            index += 1
+            continue
+        block = [lines[index].rstrip()]
+        index += 1
+        while index < len(lines) and not lines[index].strip().startswith("#EXTINF:"):
+            if lines[index].strip():
+                block.append(lines[index].rstrip())
+            index += 1
+        attributes = dict(re.findall(r'([A-Za-z0-9_-]+)="([^"]*)"', block[0]))
+        channel_id = attributes.get("tvg-id") or attributes.get("channel-id")
+        if not channel_id:
+            raise RuntimeError(f"Tunarr M3U entry has no tvg-id/channel-id: {block[0]}")
+        title = block[0].split(",", 1)[1].strip() if "," in block[0] else ""
+        name = attributes.get("tvg-name") or title or channel_id
+        icon = attributes.get("tvg-logo", "")
+        if not any(not line.strip().startswith("#") for line in block[1:]):
+            raise RuntimeError(f"Tunarr channel {channel_id} has no stream URL.")
+        entries.append({"id": channel_id, "display": attributes.get("tvg-chno", ""), "name": name, "description": name, "icon": icon, "background": icon, "source": "tunarr", "m3u_block": block})
+    if not entries:
+        raise RuntimeError("Tunarr M3U contains no #EXTINF channel entries.")
+    ids = [item["id"] for item in entries]
+    if len(ids) != len(set(ids)):
+        raise RuntimeError("Tunarr M3U contains duplicate channel IDs.")
+    return entries
+
+
+def update_combined_playlist(tunarr_channels):
+    """Retain the seven fixed radio entries and replace the Tunarr section."""
+    path = Path(PLAYLIST_OUTPUT)
+    existing = path.read_text(encoding="utf-8") if path.exists() else "#EXTM3U"
+    lines = existing.splitlines()
+    header = next((line for line in lines if line.startswith("#EXTM3U")), "#EXTM3U")
+    if "url-tvg=" in header.lower() or "x-tvg-url=" in header.lower():
+        header = "#EXTM3U"
+    blocks, block = [], []
+    for line in lines:
+        if line.startswith("#EXTM3U"):
+            continue
+        if line.startswith("#EXTINF:"):
+            if block:
+                blocks.append(block)
+            block = [line]
+        elif block:
+            block.append(line)
+    if block:
+        blocks.append(block)
+    radio_blocks = [item for item in blocks if any(f'tvg-id="{channel_id}"' in item[0] for channel_id in RADIO_CHANNEL_IDS)]
+    output = [header]
+    for item in radio_blocks:
+        output.extend(item)
+    for channel in tunarr_channels:
+        output.extend(channel["m3u_block"])
+    path.write_text("\n".join(output).rstrip() + "\n", encoding="utf-8")
+    print(f"Updated combined M3U with {len(tunarr_channels)} Tunarr channels.")
+
+
+def fetch_tunarr_channels_and_schedule(minimum, maximum):
+    """Discover all Tunarr channels from M3U and import their XMLTV programmes."""
+    tunarr_channels = parse_tunarr_m3u(fetch_text(TUNARR_M3U_URL, "application/vnd.apple.mpegurl,audio/x-mpegurl,*/*"))
+    try:
+        root = ET.fromstring(fetch_text(TUNARR_XMLTV_URL, "application/xml,text/xml,*/*"))
+    except ET.ParseError as error:
+        raise RuntimeError("Tunarr XMLTV feed is not valid XML.") from error
+    xml_channels = {item.get("id"): item for item in root.findall("channel") if item.get("id")}
+    missing = sorted(channel["id"] for channel in tunarr_channels if channel["id"] not in xml_channels)
+    if missing:
+        raise RuntimeError(f"Tunarr M3U channels are missing from XMLTV: {missing}")
+    events_by_channel = {channel["id"]: [] for channel in tunarr_channels}
+    channel_lookup = {channel["id"]: channel for channel in tunarr_channels}
+    for channel in tunarr_channels:
+        xml_channel = xml_channels[channel["id"]]
+        if not channel["icon"]:
+            icon_element = xml_channel.find("icon")
+            if icon_element is not None:
+                channel["icon"] = icon_element.get("src", "")
+                channel["background"] = channel["icon"]
     for programme in root.findall("programme"):
-        if programme.get("channel") != channel_id:
+        channel_id = programme.get("channel")
+        if channel_id not in channel_lookup:
             continue
-        start = parse_xmltv_datetime(programme.get("start"))
-        end = parse_xmltv_datetime(programme.get("stop"))
-        if start is None or end is None or end <= start or end < minimum or start > maximum:
+        channel = channel_lookup[channel_id]
+        start, end = parse_xmltv_datetime(programme.get("start")), parse_xmltv_datetime(programme.get("stop"))
+        if start is None or end is None or end <= start or end <= minimum or start >= maximum:
             continue
-        title = (programme.findtext("title") or channel_name).strip()
-        description = (programme.findtext("desc") or channel_name).strip()
+        clipped_start, clipped_end = max(start, minimum), min(end, maximum)
+        source_programme = ET.fromstring(ET.tostring(programme, encoding="unicode"))
+        source_programme.set("start", xmltv_datetime(clipped_start))
+        source_programme.set("stop", xmltv_datetime(clipped_end))
+        title = (programme.findtext("title") or channel["name"]).strip()
+        description = (programme.findtext("desc") or channel["name"]).strip()
         icon_element = programme.find("icon")
-        image_element = programme.find("image")
-        icon = (icon_element.get("src") if icon_element is not None else None) or (image_element.text.strip() if image_element is not None and image_element.text else None)
-        events.append({
-            "channel_id": channel_id,
-            "channel_name": channel_name,
-            "title": title,
-            "description": description,
-            "start": max(start, minimum),
-            "end": min(end, maximum),
-            "icon": icon,
-            "fallback": False,
-            "live_program": programme.find("live") is not None,
-            "source_xml": programme,
-        })
-
-    if not events:
-        raise RuntimeError(f"Tunarr XMLTV contains no valid {channel_name} programmes in the current 7-day EPG window.")
-    print(f"Loaded {len(events)} Tunarr programmes for {channel_name}.")
-    return events
-
+        icon = icon_element.get("src") if icon_element is not None else channel["icon"]
+        events_by_channel[channel_id].append({"channel_id": channel_id, "channel_name": channel["name"], "title": title, "description": description, "start": clipped_start, "end": clipped_end, "icon": icon, "fallback": False, "live_program": programme.find("live") is not None, "source_xml": source_programme})
+    print(f"Discovered {len(tunarr_channels)} Tunarr channels and {sum(map(len, events_by_channel.values()))} programmes.")
+    return tunarr_channels, events_by_channel
 
 def xmltv_datetime(dt):
     dt = station_datetime(dt)
@@ -620,6 +678,9 @@ def main():
     all_events = []
     schedule_cache = {}
     streamer_directories = {}
+    tunarr_channels, tunarr_events = fetch_tunarr_channels_and_schedule(start_time, end_time)
+    CHANNELS.extend(tunarr_channels)
+    update_combined_playlist(tunarr_channels)
     for station_slug in STATIONS.values():
         try:
             directory, _raw_streamers = build_streamer_directory(station_slug, station_base_url(station_slug))
@@ -628,11 +689,10 @@ def main():
         except Exception as error:
             print(f"Streamer directory fetch failed for {station_slug}: {error}")
             streamer_directories[station_slug] = {}
-    tunarr_channel_id = "C1.49.tunarr.com"
     for channel in CHANNELS:
         channel_id = channel["id"]
-        if channel_id == tunarr_channel_id:
-            all_events.extend(fetch_tunarr_schedule(start_time, end_time))
+        if channel.get("source") == "tunarr":
+            all_events.extend(fill_schedule_gaps(channel, tunarr_events[channel_id], start_time, end_time))
             continue
         if channel_id not in STATIONS:
             all_events.extend(create_no_schedule_channel(channel, start_time, end_time))
