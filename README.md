@@ -2,7 +2,7 @@
 
 **La Marque TX #1 Hit Music Station**
 
-This repository publishes a combined IPTV playlist and electronic programme guide (EPG) for 91.3 Ayclt FM radio channels, studio cameras, and every channel discovered from Tunarr. AzuraCast remains the source for radio schedules. Tunarr's live M3U and XMLTV feeds supply TV channel streams, metadata, and programme schedules. GitHub Actions refreshes the combined outputs every five minutes.
+This repository publishes an IPTV playlist and electronic programme guide (EPG) for the fixed 91.3 Ayclt FM radio and studio-camera channels only. AzuraCast supplies radio schedules. GitHub Actions refreshes the outputs every five minutes.
 
 ## Channels
 
@@ -19,7 +19,7 @@ This repository publishes a combined IPTV playlist and electronic programme guid
 
 The Live Studio Cam and Mobile Studio Cam are separate guide channels, but both mirror the main 91.3 Ayclt FM schedule and use the main station artwork.
 
-Tunarr TV channels are discovered automatically from `http://tv.913aycltfm.com/api/channels.m3u`. Their programme data is imported from `http://tv.913aycltfm.com/api/xmltv.xml`. New or removed Tunarr channels are reflected in the generated playlist and guides on the next successful run. The `djay CM TV` channel is fixed at display number `2`. All other Tunarr channels are numbered automatically in feed order starting at `2.1`, then `2.2` through `2.9`, followed by `3.1`, `3.2`, and onward. Source channel numbers are replaced by this rule.
+Tunarr integration has been removed. No Tunarr channels or programmes are imported; the generated playlist and guide contain only the fixed radio and studio-camera channels listed above.
 
 ## Playlist and guide links
 
@@ -108,10 +108,10 @@ Each run:
 1. Checks out the repository and sets up Python 3.12.
 2. Checks Central Time daylight-saving timestamp handling.
 3. Retrieves each radio station's AzuraCast schedule and streamer directory.
-4. Downloads Tunarr's current M3U and XMLTV feeds and discovers every TV channel.
+4. Generates the radio-only playlist and guide without importing external TV channels.
 5. Rebuilds the combined playlist while preserving the fixed radio entries.
 6. Generates the 7-day radio and TV guides, filling schedule gaps.
-7. Validates XML, JSON, fixed radio coverage, dynamic Tunarr channel coverage, playlist/XMLTV alignment, timelines, and LIVE metadata.
+7. Validates XML, JSON, fixed radio coverage, playlist/XMLTV alignment, timelines, and LIVE metadata.
 8. Commits the updated playlist, XMLTV, and JSON files when their contents change.
 
 GitHub controls when scheduled jobs start, so a scheduled run may begin later than its requested minute. A new EPG commit is created only when the generated files have changed; no new commit does not necessarily mean the workflow did not run.
@@ -170,11 +170,11 @@ Use the equivalent playlist and XMLTV URLs in other IPTV applications that suppo
 |---|---|
 | `91.3_Ayclt_FM_radio_playlist.m3u` | IPTV channel playlist and stream URLs |
 | `91.3_Ayclt_FM_radio_guide.xml` | XMLTV programme guide |
-| `epg.json` | Combined radio and Tunarr TV JSON programme data |
-| `generate_epg.py` | AzuraCast and Tunarr-to-M3U/XMLTV/JSON generator |
+| `epg.json` | Radio and studio-camera JSON programme data |
+| `generate_epg.py` | AzuraCast-to-M3U/XMLTV/JSON generator |
 | `.github/workflows/update-epg.yml` | Automated generation, validation, and publishing |
 
-The M3U, XMLTV, and JSON files are generated/maintained outputs. Tunarr entries in the M3U are refreshed from the Tunarr feed; manual edits to generated outputs may be overwritten by the next successful run.
+The M3U, XMLTV, and JSON files are generated/maintained outputs. The M3U is rebuilt using only the fixed radio and studio-camera channels; manual edits to generated outputs may be overwritten by the next successful run.
 
 ## Project links
 
