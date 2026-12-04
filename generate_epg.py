@@ -189,6 +189,15 @@ def update_combined_playlist():
     print(f"Updated radio-only M3U with {len(radio_blocks)} fixed channels.")
 
 
+def xmltv_datetime(dt):
+    dt = station_datetime(dt)
+    offset = dt.utcoffset() or timedelta(0)
+    minutes = int(offset.total_seconds() / 60)
+    sign = "+" if minutes >= 0 else "-"
+    minutes = abs(minutes)
+    return f"{dt:%Y%m%d%H%M%S} {sign}{minutes // 60:02d}{minutes % 60:02d}"
+
+
 def get_program_title(item, channel_name):
     value = get_field(item, ["name", "title", "program_name", "show_name", "playlist_name", "streamer_name", "dj_name"])
     if isinstance(value, dict):
