@@ -185,7 +185,7 @@ def update_combined_playlist():
         if output and output[-1] != header:
             output.append("")
         output.extend(item)
-    path.write_text("\\n".join(output).rstrip() + "\\n", encoding="utf-8")
+    path.write_text("\n".join(output).rstrip() + "\n", encoding="utf-8")
     print(f"Updated radio-only M3U with {len(radio_blocks)} fixed channels.")
 
 
