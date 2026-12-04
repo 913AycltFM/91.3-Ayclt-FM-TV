@@ -180,11 +180,11 @@ def update_combined_playlist():
         item for item in blocks
         if any(f'tvg-id="{channel_id}"' in item[0] for channel_id in RADIO_CHANNEL_IDS)
     ]
-    output = [header]
-    for item in radio_blocks:
-        if output and output[-1] != header:
+    output = [header, ""]
+    for index, item in enumerate(radio_blocks):
+        if index:
             output.append("")
-        output.extend(item)
+        output.extend(line for line in item if line.strip())
     path.write_text("\n".join(output).rstrip() + "\n", encoding="utf-8")
     print(f"Updated radio-only M3U with {len(radio_blocks)} fixed channels.")
 
