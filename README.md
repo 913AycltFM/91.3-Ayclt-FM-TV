@@ -2,7 +2,7 @@
 
 **La Marque TX #1 Hit Music Station**
 
-This repository publishes an IPTV playlist and electronic programme guide (EPG) for the fixed 91.3 Ayclt FM radio and studio-camera channels only. AzuraCast supplies radio schedules. GitHub Actions refreshes the outputs every five minutes.
+This repository publishes a manually maintained IPTV playlist and automatically generated electronic programme guide (EPG) for the fixed 91.3 Ayclt FM radio and studio-camera channels. You alone edit the M3U playlist; GitHub Actions refreshes the XMLTV and JSON guide files every five minutes.
 
 ## Channels
 
@@ -18,7 +18,7 @@ This repository publishes an IPTV playlist and electronic programme guide (EPG) 
 
 The Live Studio Cam and Mobile Studio Cam are separate guide channels, but both mirror the main 91.3 Ayclt FM schedule and use the main station artwork.
 
-Tunarr integration has been removed. No Tunarr channels or programmes are imported; the generated playlist and guide contain only the fixed radio and studio-camera channels listed above.
+Tunarr integration has been removed. No Tunarr channels or programmes are imported. The manually maintained playlist and generated guide are intended to use the fixed radio and studio-camera channel IDs listed above.
 
 ## Playlist and guide links
 
@@ -28,7 +28,7 @@ Use these public GitHub-hosted files in your IPTV player or media server:
 - **XMLTV guide:** [91.3 Ayclt FM XMLTV EPG](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-TV/main/91.3_Ayclt_FM_radio_guide.xml)
 - **JSON guide:** [epg.json](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-TV/main/epg.json)
 
-The M3U intentionally does not contain a `url-tvg` attribute. Configure the XMLTV guide separately in your IPTV application.
+The M3U is manually maintained and intentionally does not contain a `url-tvg` attribute. Configure the XMLTV guide separately in your IPTV application. GitHub Actions never generates, edits, validates, or commits the M3U.
 
 ## EPG generation and schedule filters
 
@@ -106,11 +106,9 @@ Each run:
 1. Checks out the repository and sets up Python 3.12.
 2. Checks Central Time daylight-saving timestamp handling.
 3. Retrieves each radio station's AzuraCast schedule and streamer directory.
-4. Generates the radio-only playlist and guide without importing external TV channels.
-5. Rebuilds the combined playlist while preserving the fixed radio entries.
-6. Generates the 7-day radio and TV guides, filling schedule gaps.
-7. Validates XML, JSON, fixed radio coverage, playlist/XMLTV alignment, timelines, and LIVE metadata.
-8. Commits the updated playlist, XMLTV, and JSON files when their contents change.
+4. Generates the 7-day XMLTV and JSON guides, filling schedule gaps.
+5. Validates XML, JSON, fixed channel coverage, timelines, and LIVE metadata.
+6. Commits only the updated XMLTV and JSON files when their contents change.
 
 GitHub controls when scheduled jobs start, so a scheduled run may begin later than its requested minute. A new EPG commit is created only when the generated files have changed; no new commit does not necessarily mean the workflow did not run.
 
@@ -169,10 +167,10 @@ Use the equivalent playlist and XMLTV URLs in other IPTV applications that suppo
 | `91.3_Ayclt_FM_radio_playlist.m3u` | IPTV channel playlist and stream URLs |
 | `91.3_Ayclt_FM_radio_guide.xml` | XMLTV programme guide |
 | `epg.json` | Radio and studio-camera JSON programme data |
-| `generate_epg.py` | AzuraCast-to-M3U/XMLTV/JSON generator |
+| `generate_epg.py` | AzuraCast-to-XMLTV/JSON generator |
 | `.github/workflows/update-epg.yml` | Automated generation, validation, and publishing |
 
-The M3U, XMLTV, and JSON files are generated/maintained outputs. The M3U is rebuilt using only the fixed radio and studio-camera channels; manual edits to generated outputs may be overwritten by the next successful run.
+The M3U is a manually maintained file. Only you edit it; GitHub Actions does not touch it. The XMLTV and JSON files are generated automatically and may be updated by each successful EPG run.
 
 ## Project links
 
