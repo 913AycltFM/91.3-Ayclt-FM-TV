@@ -9,14 +9,12 @@ from zoneinfo import ZoneInfo
 import time
 import ssl
 import re
-from pathlib import Path
 
 AZURACAST_BASE_URL = "https://radio.913aycltfm.com"
 TIMEZONE = ZoneInfo("America/Chicago")
 DAYS_AHEAD = 7
 XML_OUTPUT = "91.3_Ayclt_FM_radio_guide.xml"
 JSON_OUTPUT = "epg.json"
-PLAYLIST_OUTPUT = "91.3_Ayclt_FM_radio_playlist.m3u"
 RADIO_CHANNEL_IDS = {"913AycltFM", "913AycltFMHD2", "913AycltFMHD3", "913AycltFMHD4", "GamingCentralRadio", "913AycltFMLiveStudioCam", "913AycltFMMobileStudioCam"}
 
 STATIONS = {
@@ -155,38 +153,6 @@ def parse_xmltv_datetime(value):
     except (TypeError, ValueError):
         return None
 
-
-def update_combined_playlist():
-    """Keep only the fixed radio and studio-camera channels in the M3U."""
-    path = Path(PLAYLIST_OUTPUT)
-    existing = path.read_text(encoding="utf-8") if path.exists() else "#EXTM3U"
-    lines = existing.splitlines()
-    header = next((line for line in lines if line.startswith("#EXTM3U")), "#EXTM3U")
-    if "url-tvg=" in header.lower() or "x-tvg-url=" in header.lower():
-        header = "#EXTM3U"
-    blocks, block = [], []
-    for line in lines:
-        if line.startswith("#EXTM3U"):
-            continue
-        if line.startswith("#EXTINF:"):
-            if block:
-                blocks.append(block)
-            block = [line]
-        elif block:
-            block.append(line)
-    if block:
-        blocks.append(block)
-    radio_blocks = [
-        item for item in blocks
-        if any(f'tvg-id="{channel_id}"' in item[0] for channel_id in RADIO_CHANNEL_IDS)
-    ]
-    output = [header, ""]
-    for index, item in enumerate(radio_blocks):
-        if index:
-            output.append("")
-        output.extend(line for line in item if line.strip())
-    path.write_text("\n".join(output).rstrip() + "\n", encoding="utf-8")
-    print(f"Updated radio-only M3U with {len(radio_blocks)} fixed channels.")
 
 
 def xmltv_datetime(dt):
@@ -593,7 +559,6 @@ def main():
     all_events = []
     schedule_cache = {}
     streamer_directories = {}
-    update_combined_playlist()
     for station_slug in STATIONS.values():
         try:
             directory, _raw_streamers = build_streamer_directory(station_slug, station_base_url(station_slug))
